@@ -69,7 +69,7 @@ typedef struct {
     u8_t active_level;
 }led_map;
 
-
+/////
 #ifndef CONFIG_SOC_MAPPING_PSRAM
 #ifndef CONFIG_BT_CONTROLER_DEBUG_GPIO
 #define BOARD_LED_MAP   \
