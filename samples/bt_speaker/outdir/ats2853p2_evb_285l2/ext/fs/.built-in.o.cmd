@@ -1,0 +1,1 @@
+cmd_ext/fs/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/fs/built-in.o ext/fs/fat/built-in.o ext/fs/sdfs/built-in.o ext/fs/nls/built-in.o 

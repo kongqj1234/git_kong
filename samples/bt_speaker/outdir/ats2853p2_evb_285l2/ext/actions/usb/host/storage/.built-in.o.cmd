@@ -1,0 +1,1 @@
+cmd_ext/actions/usb/host/storage/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/usb/host/storage/built-in.o ext/actions/usb/host/storage/usb_storage.o 

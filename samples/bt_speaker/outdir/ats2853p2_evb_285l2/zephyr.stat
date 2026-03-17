@@ -1,0 +1,142 @@
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           CSKY
+  Version:                           0x1
+  Entry point address:               0x10b1ebc
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          10759540 (bytes into file)
+  Flags:                             0x20000010
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         25
+  Size of section headers:           40 (bytes)
+  Number of section headers:         58
+  Section header string table index: 55
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] text              PROGBITS        01000000 000354 0fb8fc 00 WAX  0   0  4
+  [ 2] initlevel         PROGBITS        010fb8fc 0fbc50 00024c 00   A  0   0  4
+  [ 3] initshell         PROGBITS        010fbb48 0fbe9c 00006c 00   A  0   0  4
+  [ 4] devconfig         PROGBITS        010fbbb4 0fbf08 00024c 00   A  0   0  4
+  [ 5] _bt_channels_area PROGBITS        010fbe00 0fc154 000024 00   A  0   0  4
+  [ 6] _bt_br_channels_a PROGBITS        010fbe24 0fc178 000010 00   A  0   0  4
+  [ 7] _bt_gatt_over_br_ PROGBITS        010fbe34 0fc188 000004 00   A  0   0  4
+  [ 8] _bt_services_area PROGBITS        010fbe38 0fc18c 000060 00   A  0   0  4
+  [ 9] rodata            PROGBITS        010fbe98 0fc1ec 0407bc 00   A  0   0  4
+  [10] .overlay.bss.apwa NOBITS          00030ca4 000354 000248 00  WA  0   0  4
+  [11] .overlay.bss.apfl NOBITS          00030ca4 000354 000470 00  WA  0   0  4
+  [12] .overlay.bss.apmp NOBITS          00030ca4 000354 000c58 00  WA  0   0  4
+  [13] .overlay.bss.apap NOBITS          00030ca4 000354 000c50 00  WA  0   0  4
+  [14] .overlay.bss.apwm NOBITS          00030ca4 000354 0005bc 00  WA  0   0  4
+  [15] .overlay.bss.apaa NOBITS          00030ca4 000354 000dd0 00  WA  0   0  4
+  [16] BTCON_ROM         PROGBITS        000525f0 13e634 00bd38 00  AX  0   0  4
+  [17] RAM_FUNCTION      PROGBITS        00094570 14c6f0 003174 00 WAX  0   0  4
+  [18] datas             PROGBITS        00080000 13c9a8 001680 00  WA  0   0  4
+  [19] _k_mem_slab_area  PROGBITS        00081680 13e028 00008c 00  WA  0   0  4
+  [20] _k_sem_area       PROGBITS        0008170c 13e0b4 000060 00  WA  0   0  4
+  [21] _k_mutex_area     PROGBITS        0008176c 13e114 0002a8 00  WA  0   0  4
+  [22] _k_queue_area     PROGBITS        00081a14 13e3bc 000010 00  WA  0   0  4
+  [23] _k_stack_area     PROGBITS        00081a24 13e3cc 000014 00  WA  0   0  4
+  [24] _k_mbox_area      PROGBITS        00081a38 13e3e0 000010 00  WA  0   0  4
+  [25] _k_work_area      PROGBITS        00081a48 13e3f0 000024 00  WA  0   0  4
+  [26] _net_buf_pool_are PROGBITS        00081a6c 13e414 000220 00  WA  0   0  4
+  [27] BTCON_FIXBSS      NOBITS          0004e700 000354 003ef0 00  WA  0   0  4
+  [28] OTA_BSS           PROGBITS        00060000 14f864 000000 00   W  0   0  1
+  [29] heap              NOBITS          00098800 000354 003800 00  WA  0   0  1
+  [30] WOOFER_BSS        NOBITS          0004cf00 000354 000514 00  WA  0   0  4
+  [31] .overlay.bss.shar PROGBITS        0004d414 14a36c 001200 00  WA  0   0  1
+  [32] .overlay.bss.snoo PROGBITS        0004d414 14b56c 0004e0 00  WA  0   0  4
+  [33] bss               NOBITS          00081c8c 000354 00c014 00  WA  0   0  4
+  [34] noinit            NOBITS          0008dca0 000354 004000 00  WA  0   0  4
+  [35] .overlay.bss.disk PROGBITS        00030000 14ba4c 000ca4 00  WA  0   0  4
+  [36] .overlay.bss.usbs NOBITS          00030000 14c6f0 0004b0 00  WA  0   0  4
+  [37] _PARSER_BSS_SECTI NOBITS          00034000 000354 001000 00  WA  0   0  1
+  [38] _ASRC_BSS_SECTION NOBITS          00036000 000354 000e00 00  WA  0   0  4
+  [39] _SRV_BSS_SECTION  NOBITS          00037000 000354 001000 00  WA  0   0  4
+  [40] _TRACE_PRINTBUF_S NOBITS          00097800 000354 001000 00  WA  0   0  1
+  [41] .RAM_ESD_DATA     NOBITS          00097780 000354 000080 00  WA  0   0  4
+  [42] .RAM_BOOTINFO_DAT NOBITS          00097770 000354 000010 00  WA  0   0  4
+  [43] .BTCON_MEMPOOL    NOBITS          68000000 14f864 007e08 00  WA  0   0  4
+  [44] .debug_info       PROGBITS        00000000 14f864 48d9b0 00      0   0  1
+  [45] .debug_abbrev     PROGBITS        00000000 5dd214 074bc7 00      0   0  1
+  [46] .debug_aranges    PROGBITS        00000000 651de0 013700 00      0   0  8
+  [47] .debug_line       PROGBITS        00000000 6654e0 0efd37 00      0   0  1
+  [48] .debug_str        PROGBITS        00000000 755217 0862ca 01  MS  0   0  1
+  [49] .comment          PROGBITS        00000000 7db4e1 000073 01  MS  0   0  1
+  [50] .csky.attributes  CSKY_ATTRIBUTES 00000000 7db554 00000f 00      0   0  1
+  [51] .csky_stack_size  PROGBITS        00000000 7db570 00f54c 00      0   0 16
+  [52] .debug_frame      PROGBITS        00000000 7eaabc 043978 00      0   0  4
+  [53] .debug_loc        PROGBITS        00000000 82e434 10f156 00      0   0  1
+  [54] .debug_ranges     PROGBITS        00000000 93d590 028a48 00      0   0  8
+  [55] .shstrtab         STRTAB          00000000 a42a33 000340 00      0   0  1
+  [56] .symtab           SYMTAB          00000000 965fd8 08dbc0 10     57 26897  4
+  [57] .strtab           STRTAB          00000000 9f3b98 04ee9b 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  p (processor specific)
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x000354 0x00030ca4 0x00030ca4 0x00000 0x00470 RW  0x4
+  LOAD           0x000354 0x00030ca4 0x00031114 0x00000 0x005bc RW  0x4
+  LOAD           0x000354 0x00030ca4 0x000316d0 0x00000 0x00c50 RW  0x4
+  LOAD           0x000354 0x00030ca4 0x00032320 0x00000 0x00c58 RW  0x4
+  LOAD           0x000354 0x00030ca4 0x00032f78 0x00000 0x00248 RW  0x4
+  LOAD           0x000354 0x00030ca4 0x000331c0 0x00000 0x00dd0 RW  0x4
+  LOAD           0x000354 0x00034000 0x00034000 0x00000 0x01000 RW  0x1
+  LOAD           0x000354 0x00036000 0x00036000 0x00000 0x00e00 RW  0x4
+  LOAD           0x000354 0x00037000 0x00037000 0x00000 0x01000 RW  0x4
+  LOAD           0x000354 0x0004cf00 0x0004cf00 0x00000 0x00514 RW  0x4
+  LOAD           0x000354 0x0004e700 0x0004e700 0x00000 0x03ef0 RW  0x4
+  LOAD           0x000354 0x00081c8c 0x00081c8c 0x00000 0x10014 RW  0x4
+  LOAD           0x000354 0x00097770 0x00097770 0x00000 0x00010 RW  0x4
+  LOAD           0x000354 0x00097780 0x00097780 0x00000 0x00080 RW  0x4
+  LOAD           0x000354 0x00097800 0x00097800 0x00000 0x01000 RW  0x1
+  LOAD           0x000354 0x00098800 0x00098800 0x00000 0x03800 RW  0x1
+  LOAD           0x000354 0x01000000 0x01000000 0x13c654 0x13c654 RWE 0x4
+  LOAD           0x13c9a8 0x00080000 0x0113c654 0x01c8c 0x01c8c RW  0x4
+  LOAD           0x13e634 0x000525f0 0x0113e2e0 0x0bd38 0x0bd38 R E 0x4
+  LOAD           0x14a36c 0x0004d414 0x0114a018 0x01200 0x01200 RW  0x1
+  LOAD           0x14b56c 0x0004d414 0x0114b218 0x004e0 0x004e0 RW  0x4
+  LOAD           0x14ba4c 0x00030000 0x0114b6f8 0x00ca4 0x00ca4 RW  0x4
+  LOAD           0x14c6f0 0x00030000 0x0114c39c 0x00000 0x004b0 RW  0x4
+  LOAD           0x14c6f0 0x00094570 0x0114c39c 0x03174 0x03174 RWE 0x4
+  LOAD           0x14f864 0x68000000 0x68000000 0x00000 0x07e08 RW  0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .overlay.bss.apwav .overlay.bss.apfla 
+   01     .overlay.bss.apwav .overlay.bss.apfla .overlay.bss.apwma 
+   02     .overlay.bss.apwav .overlay.bss.apfla .overlay.bss.apape .overlay.bss.apwma 
+   03     .overlay.bss.apwav .overlay.bss.apfla .overlay.bss.apmp3 .overlay.bss.apape .overlay.bss.apwma 
+   04     .overlay.bss.apwav 
+   05     .overlay.bss.apwav .overlay.bss.apfla .overlay.bss.apmp3 .overlay.bss.apape .overlay.bss.apwma .overlay.bss.apaac 
+   06     _PARSER_BSS_SECTION_NAME 
+   07     _ASRC_BSS_SECTION_NAME 
+   08     _SRV_BSS_SECTION 
+   09     WOOFER_BSS 
+   10     BTCON_FIXBSS 
+   11     bss noinit 
+   12     .RAM_BOOTINFO_DATA 
+   13     .RAM_ESD_DATA 
+   14     _TRACE_PRINTBUF_SECTION_NAME 
+   15     heap 
+   16     text initlevel initshell devconfig _bt_channels_area _bt_br_channels_area _bt_gatt_over_br_user_info_area _bt_services_area rodata 
+   17     datas _k_mem_slab_area _k_sem_area _k_mutex_area _k_queue_area _k_stack_area _k_mbox_area _k_work_area _net_buf_pool_area 
+   18     BTCON_ROM 
+   19     .overlay.bss.share4 
+   20     .overlay.bss.snoop 
+   21     .overlay.bss.diskio .overlay.bss.usbscan 
+   22     .overlay.bss.usbscan 
+   23     RAM_FUNCTION 
+   24     .BTCON_MEMPOOL 

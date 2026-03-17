@@ -1,0 +1,1 @@
+cmd_subsys/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o subsys/built-in.o subsys/fs/built-in.o subsys/shell/built-in.o subsys/disk/built-in.o subsys/logging/built-in.o subsys/debug/built-in.o subsys/partition/built-in.o subsys/fw_version/built-in.o 

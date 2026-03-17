@@ -1,0 +1,1 @@
+cmd_misc/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o misc/built-in.o misc/printk.o misc/print_buffer.o misc/generated/built-in.o misc/section_overlay.o 

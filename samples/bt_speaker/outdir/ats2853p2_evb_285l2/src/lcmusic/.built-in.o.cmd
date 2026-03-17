@@ -1,0 +1,1 @@
+cmd_src/lcmusic/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/lcmusic/built-in.o src/lcmusic/lcmusic_main.o src/lcmusic/lcmusic_event.o src/lcmusic/lcmusic_file_selector.o src/lcmusic/lcmusic_breakpoint.o src/lcmusic/lcmusic_view.o src/lcmusic/local_player.o src/lcmusic/lcmusic_bms_media.o 

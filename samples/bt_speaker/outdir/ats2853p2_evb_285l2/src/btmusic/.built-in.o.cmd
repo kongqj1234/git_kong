@@ -1,0 +1,1 @@
+cmd_src/btmusic/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/btmusic/built-in.o src/btmusic/btmusic_main.o src/btmusic/btmusic_func.o src/btmusic/btmusic_event.o src/btmusic/btmusic_view.o src/btmusic/btmusic_media.o 

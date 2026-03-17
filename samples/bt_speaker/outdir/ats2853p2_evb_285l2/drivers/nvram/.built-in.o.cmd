@@ -1,0 +1,1 @@
+cmd_drivers/nvram/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o drivers/nvram/built-in.o drivers/nvram/nvram_config.o drivers/nvram/nvram_storage.o 

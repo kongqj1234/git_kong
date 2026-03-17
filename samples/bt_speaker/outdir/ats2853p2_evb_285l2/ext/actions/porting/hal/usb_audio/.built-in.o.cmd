@@ -1,0 +1,1 @@
+cmd_ext/actions/porting/hal/usb_audio/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/porting/hal/usb_audio/built-in.o ext/actions/porting/hal/usb_audio/usb_hid.o ext/actions/porting/hal/usb_audio/usb_audio_upload_stream.o ext/actions/porting/hal/usb_audio/usb_audio.o 

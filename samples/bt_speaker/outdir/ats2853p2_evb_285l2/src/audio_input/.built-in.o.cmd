@@ -1,0 +1,1 @@
+cmd_src/audio_input/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/audio_input/built-in.o src/audio_input/audio_input_main.o src/audio_input/audio_input_media.o src/audio_input/audio_input_event.o src/audio_input/audio_input_view.o 

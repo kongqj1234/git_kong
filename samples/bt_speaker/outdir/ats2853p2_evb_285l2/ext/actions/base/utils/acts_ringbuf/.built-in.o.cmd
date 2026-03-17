@@ -1,0 +1,1 @@
+cmd_ext/actions/base/utils/acts_ringbuf/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/base/utils/acts_ringbuf/built-in.o ext/actions/base/utils/acts_ringbuf/acts_ringbuf.o 

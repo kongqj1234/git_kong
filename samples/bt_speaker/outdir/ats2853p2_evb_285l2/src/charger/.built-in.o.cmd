@@ -1,0 +1,1 @@
+cmd_src/charger/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/charger/built-in.o src/charger/charger_main.o src/charger/charger_view.o 

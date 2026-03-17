@@ -1,0 +1,1 @@
+cmd_ext/actions/bluetooth/bt_stack/services/built-in.o :=  rm -f ext/actions/bluetooth/bt_stack/services/built-in.o; /opt/csky-elfabiv2/bin/csky-abiv2-elf-ar rcsD ext/actions/bluetooth/bt_stack/services/built-in.o

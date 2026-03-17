@@ -1,0 +1,1 @@
+cmd_ext/actions/porting/hal/bluetooth/bt_drv/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/porting/hal/bluetooth/bt_drv/built-in.o ext/actions/porting/hal/bluetooth/bt_drv/bt_drv_andesc_phoenix/built-in.o 

@@ -1,0 +1,1 @@
+cmd_arch/csky/soc/actions/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o arch/csky/soc/actions/built-in.o arch/csky/soc/actions/andesc/built-in.o 

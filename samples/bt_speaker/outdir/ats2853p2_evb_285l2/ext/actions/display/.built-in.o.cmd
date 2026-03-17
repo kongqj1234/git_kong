@@ -1,0 +1,1 @@
+cmd_ext/actions/display/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/display/built-in.o ext/actions/display/ui_manager.o ext/actions/display/led_manager.o 

@@ -1,0 +1,1 @@
+cmd_ext/actions/base/core/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/base/core/built-in.o ext/actions/base/core/app_manager.o ext/actions/base/core/msg_manager.o ext/actions/base/core/srv_manager.o 

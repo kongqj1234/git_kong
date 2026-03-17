@@ -1,0 +1,1 @@
+cmd_src/lemusic/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/lemusic/built-in.o src/lemusic/lemusic_main.o src/lemusic/lemusic_media.o src/lemusic/lemusic_event.o src/lemusic/lemusic_view.o 

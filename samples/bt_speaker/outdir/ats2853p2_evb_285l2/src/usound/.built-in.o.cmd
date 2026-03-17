@@ -1,0 +1,1 @@
+cmd_src/usound/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/usound/built-in.o src/usound/usound_main.o src/usound/usound_media.o src/usound/usound_event.o src/usound/usound_view.o 

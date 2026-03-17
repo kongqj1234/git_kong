@@ -1,0 +1,1 @@
+cmd_ext/actions/porting/arithmetic/codec/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/porting/arithmetic/codec/built-in.o ext/actions/porting/arithmetic/codec/pcm_decoder.o ext/actions/porting/arithmetic/codec/pcm_encoder.o 

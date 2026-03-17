@@ -1,0 +1,1 @@
+cmd_drivers/audio/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o drivers/audio/built-in.o drivers/audio/rocky/built-in.o drivers/audio/andes/built-in.o 

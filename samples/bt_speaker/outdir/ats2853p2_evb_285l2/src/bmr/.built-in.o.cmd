@@ -1,0 +1,1 @@
+cmd_src/bmr/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/bmr/built-in.o src/bmr/bmr_main.o src/bmr/bmr_media.o src/bmr/bmr_event.o src/bmr/bmr_view.o 

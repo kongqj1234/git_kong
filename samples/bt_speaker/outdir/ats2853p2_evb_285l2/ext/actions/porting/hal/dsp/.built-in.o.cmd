@@ -1,0 +1,1 @@
+cmd_ext/actions/porting/hal/dsp/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/porting/hal/dsp/built-in.o ext/actions/porting/hal/dsp/dsp_hal.o ext/actions/porting/hal/dsp/dsp_function.o ext/actions/porting/hal/dsp/dsp_buffer.o ext/actions/porting/hal/dsp/dsp_image.o 

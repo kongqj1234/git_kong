@@ -1,0 +1,1 @@
+cmd_subsys/debug/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o subsys/debug/built-in.o subsys/debug/kallsyms.o subsys/debug/ramdump/built-in.o subsys/debug/task_watchdog/built-in.o subsys/debug/data_export/built-in.o 

@@ -1,0 +1,1 @@
+cmd_src/tool/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/tool/built-in.o src/tool/tool_app_main.o src/tool/tool_aset.o src/tool/tool_asqt.o src/tool/tool_att.o 

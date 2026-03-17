@@ -1,0 +1,1 @@
+cmd_ext/actions/audio/libaudio/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/audio/libaudio/built-in.o ext/actions/audio/libaudio/bluetooth_tws_observer.o ext/actions/audio/libaudio/simple_tws_observer.o 

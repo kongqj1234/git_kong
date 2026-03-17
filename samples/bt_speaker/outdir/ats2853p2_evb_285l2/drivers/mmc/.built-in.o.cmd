@@ -1,0 +1,1 @@
+cmd_drivers/mmc/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o drivers/mmc/built-in.o drivers/mmc/mmc_ops.o drivers/mmc/sd.o drivers/mmc/mmc_acts.o 

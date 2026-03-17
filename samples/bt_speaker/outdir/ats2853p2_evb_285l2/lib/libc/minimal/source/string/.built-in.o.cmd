@@ -1,0 +1,1 @@
+cmd_lib/libc/minimal/source/string/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o lib/libc/minimal/source/string/built-in.o lib/libc/minimal/source/string/strncasecmp.o lib/libc/minimal/source/string/strtok.o 

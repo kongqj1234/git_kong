@@ -1,0 +1,1 @@
+cmd_ext/actions/system/fs_manager/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/system/fs_manager/built-in.o ext/actions/system/fs_manager/fs_manager.o 

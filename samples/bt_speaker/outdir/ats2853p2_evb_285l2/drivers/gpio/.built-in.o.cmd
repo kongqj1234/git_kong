@@ -1,0 +1,1 @@
+cmd_drivers/gpio/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o drivers/gpio/built-in.o drivers/gpio/gpio_acts.o drivers/gpio/gpio_wio_acts.o 

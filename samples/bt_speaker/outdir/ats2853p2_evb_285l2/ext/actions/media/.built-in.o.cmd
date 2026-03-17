@@ -1,0 +1,1 @@
+cmd_ext/actions/media/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/media/built-in.o ext/actions/media/media_effect_param.o ext/actions/media/media_mem.o ext/actions/media/media_player.o ext/actions/media/codec_config.o ext/actions/media/ex_mic_stream.o 

@@ -1,0 +1,15 @@
+-nostartfiles -nodefaultlibs -nostdlib -static -no-pie -Wl,-X -Wl,-N -Wl,--gc-sections -Wl,--build-id=none
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/libs/csky/andesc/rom.sym -Wl,-Map=zephyr.map
+-L ./include/generated
+-u _OffsetAbsSyms -u _ConfigAbsSyms
+-e __start
+-Wl,--start-group
+-Wl,--whole-archive
+libapplication.a
+libzephyr.a
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/media/libmedia.a /home/sky/Work/2853p2_bqb/sdk/ext/actions/bluetooth/bt_service/libbt_service.a /home/sky/Work/2853p2_bqb/sdk/ext/actions/bluetooth/bt_stack/libbt_stack.a /home/sky/Work/2853p2_bqb/sdk/arch/csky/soc/actions/andesc/librom_code.a
+-Wl,--no-whole-archive
+kernel/lib.a
+./arch/csky/core/offsets/offsets.o
+-Wl,--end-group
+-L /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802 -L/home/sky/Work/2853p2_bqb/sdk/ext/actions/library/csky -L/home/sky/Work/2853p2_bqb/sdk/ext/actions/media/libal/csky/al -L/home/sky/Work/2853p2_bqb/sdk/ext/actions/library/csky/andesc -L/home/sky/Work/2853p2_bqb/sdk/ext/actions/porting/hal/bluetooth/library/csky -L/home/sky/Work/2853p2_bqb/sdk/arch/csky/soc/actions/andesc  -l_k1_mp3_p  -l_k1_ape_p  -l_k1_fla_p  -l_k1_a13_p  -l_k1_wav_p  -l_k1_w13_p  -l_k1_a13_p  -lbtcon_phoenix_p2_nocis  -lsocatp  -lgcc

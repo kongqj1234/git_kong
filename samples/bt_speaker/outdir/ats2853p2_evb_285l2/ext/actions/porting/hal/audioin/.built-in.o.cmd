@@ -1,0 +1,1 @@
+cmd_ext/actions/porting/hal/audioin/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/porting/hal/audioin/built-in.o ext/actions/porting/hal/audioin/audioin_hal.o 

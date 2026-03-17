@@ -1,0 +1,1 @@
+cmd_ext/actions/bluetooth/bt_stack/common/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/bluetooth/bt_stack/common/built-in.o ext/actions/bluetooth/bt_stack/common/dummy.o ext/actions/bluetooth/bt_stack/common/log.o ext/actions/bluetooth/bt_stack/common/rpa.o 

@@ -1,0 +1,1 @@
+cmd_drivers/dma/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o drivers/dma/built-in.o drivers/dma/vdma_acts_andes.o drivers/dma/rom_vdma_andes.o 

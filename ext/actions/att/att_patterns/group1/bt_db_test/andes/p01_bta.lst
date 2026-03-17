@@ -1,0 +1,1370 @@
+
+p01_bta.elf:     file format elf32-csky-little
+p01_bta.elf
+architecture: csky, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00061000
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x00061000 paddr 0x00100000 align 2**12
+         filesz 0x00000a50 memsz 0x00000a5c flags rwx
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         00000a50  00061000  00100000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .bss          0000000c  00061a50  00100a50  00001a50  2**2
+                  ALLOC
+  2 .debug_info   000061a7  00000000  00000000  00001a50  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  3 .debug_abbrev 00000b4d  00000000  00000000  00007bf7  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  4 .debug_loc    00002266  00000000  00000000  00008744  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  5 .debug_aranges 000002e0  00000000  00000000  0000a9b0  2**3
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_line   00001200  00000000  00000000  0000ac90  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_str    00002025  00000000  00000000  0000be90  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .csky_stack_size 0000025c  00000000  00000000  0000dec0  2**4
+                  CONTENTS, READONLY
+  9 .csky.attributes 0000000f  00000000  00000000  0000e11c  2**0
+                  CONTENTS, READONLY
+ 10 .debug_frame  000007e0  00000000  00000000  0000e12c  2**2
+                  CONTENTS, READONLY, DEBUGGING
+SYMBOL TABLE:
+00061000 l    d  .text	00000000 .text
+00061a50 l    d  .bss	00000000 .bss
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .csky_stack_size	00000000 .csky_stack_size
+00000000 l    d  .csky.attributes	00000000 .csky.attributes
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    df *ABS*	00000000 ap_autotest_modify_bt_attr.c
+00061120 l     F .text	000000d0 utf8str_to_unicode.constprop.4
+00061120 l       .text	00000000 $d
+00061120 l       .text	00000000 $t
+000611f0 l       .text	00000000 $d
+000611f0 l       .text	00000000 $t
+00061358 l       .text	00000000 $d
+00061388 l       .text	00000000 $d
+00061388 l       .text	00000000 $t
+000613b0 l       .text	00000000 $d
+000613b4 l       .text	00000000 $d
+000613b4 l       .text	00000000 $t
+0006143c l       .text	00000000 $d
+00061450 l       .text	00000000 $d
+00061450 l       .text	00000000 $t
+0006148c l       .text	00000000 $d
+00061494 l       .text	00000000 $d
+00061494 l       .text	00000000 $t
+0006151c l       .text	00000000 $d
+00061530 l       .text	00000000 $d
+00061530 l       .text	00000000 $t
+00061564 l       .text	00000000 $d
+00061000 l       .text	00000000 $d
+00061000 l       .text	00000000 $t
+0006110c l       .text	00000000 $d
+00000000 l    df *ABS*	00000000 string.c
+00061568 l       .text	00000000 $d
+00061568 l       .text	00000000 $t
+00061574 l       .text	00000000 $d
+00061574 l       .text	00000000 $t
+00061582 l       .text	00000000 $d
+00061582 l       .text	00000000 $t
+00000000 l    df *ABS*	00000000 ap_autotest_read_args.c
+00061590 l     F .text	00000030 unicode_to_uint8
+00061590 l       .text	00000000 $d
+00061590 l       .text	00000000 $t
+000615c0 l       .text	00000000 $d
+000615c0 l       .text	00000000 $t
+0006163c l       .text	00000000 $d
+0006163c l       .text	00000000 $t
+0006168a l       .text	00000000 $d
+0006168a l       .text	00000000 $t
+00000000 l    df *ABS*	00000000 ap_autotest_common.c
+000616d8 l       .text	00000000 $d
+000616d8 l       .text	00000000 $t
+000616f8 l       .text	00000000 $d
+000616f8 l       .text	00000000 $t
+00061724 l       .text	00000000 $d
+00061724 l       .text	00000000 $t
+00061758 l       .text	00000000 $d
+00061758 l       .text	00000000 $t
+00061768 l       .text	00000000 $d
+0006176c l       .text	00000000 $d
+0006176c l       .text	00000000 $t
+0006177c l       .text	00000000 $d
+00061780 l       .text	00000000 $d
+00061780 l       .text	00000000 $t
+000617c4 l       .text	00000000 $d
+000617c4 l       .text	00000000 $t
+000617f0 l       .text	00000000 $d
+000617f4 l       .text	00000000 $d
+000617f4 l       .text	00000000 $t
+00061810 l       .text	00000000 $d
+00061818 l       .text	00000000 $d
+00061818 l       .text	00000000 $t
+00061838 l       .text	00000000 $d
+0006184c l       .text	00000000 $d
+0006184c l       .text	00000000 $t
+0006185c l       .text	00000000 $d
+00061860 l       .text	00000000 $d
+00061860 l       .text	00000000 $t
+00061870 l       .text	00000000 $d
+00061874 l       .text	00000000 $d
+00061874 l       .text	00000000 $t
+0006187c l       .text	00000000 $d
+00000000 l    df *ABS*	00000000 _udivsi3.o
+00061880 l       .text	00000000 $d
+00061880 l       .text	00000000 $t
+00000000 l    df *ABS*	00000000 _umodsi3.o
+000618cc l       .text	00000000 $d
+000618cc l       .text	00000000 $t
+00000000 l    df *ABS*	00000000 ap_autotest_print.c
+000615c0 g     F .text	0000007c unicode_to_utf8_str
+00061a54 g     O .bss	00000004 self
+00061000 g     F .text	00000120 pattern_main
+00061860 g     F .text	00000014 set_nvram_db_data
+00061450 g     F .text	00000044 act_test_modify_bt_name
+00061724 g     F .text	00000032 bytes_to_unicode
+00061818 g     F .text	00000034 act_test_report_test_log
+00061780 g     F .text	00000042 act_test_report_result
+00061a50 g     O .bss	00000004 return_data
+00061880 g     F .text	0000004a .hidden __udivsi3
+0006168a g     F .text	0000004e act_test_parse_test_arg
+00061874 g     F .text	0000000c att_get_test_mode
+00061a5c g       .bss	00000000 __bss_end
+000616f8 g     F .text	0000002c two_bytes_to_unicode
+00061494 g     F .text	0000009c act_test_report_modify_ble_name_result
+00061530 g     F .text	00000038 act_test_modify_bt_ble_name
+00061a50 g       .text	00000000 __data_ram_start
+00061a50 g       .text	00000000 __core_c_code_end
+000616d8 g     F .text	00000020 byte_to_unicode
+000618cc g     F .text	00000030 .hidden __umodsi3
+000617f4 g     F .text	00000024 att_write_test_info
+00061000 g       .text	00000000 __core_c_code_start
+00061a58 g     O .bss	00000002 trans_bytes
+0006163c g     F .text	0000004e unicode_to_uint8_bytes
+000611f0 g     F .text	00000198 act_test_report_modify_bt_addr_result
+00061574 g     F .text	0000000e memcmp
+00061880 g     F .text	0000004a .hidden __udiv32
+000617c4 g     F .text	00000030 printk
+00061a50 g       .bss	00000000 __bss_start
+00061568 g     F .text	0000000c memset
+00061758 g     F .text	00000014 att_write_data
+000613b4 g     F .text	0000009c act_test_report_modify_bt_name_result
+00061388 g     F .text	0000002c act_test_modify_bt_addr
+000618cc g     F .text	00000030 .hidden __urem32
+0006176c g     F .text	00000014 att_read_data
+0006184c g     F .text	00000014 get_nvram_db_data
+00061582 g     F .text	0000000e strlen
+00061a50 g       .text	00000000 __data_ram_end
+
+
+
+Disassembly of section .text:
+
+00061000 <pattern_main>:
+   61000:	14d3      	push      	r4-r6, r15
+   61002:	1425      	subi      	sp, sp, 20
+   61004:	6d03      	mov      	r4, r0
+   61006:	3100      	movi      	r1, 0
+   61008:	1201      	lrw      	r0, 0x61a50	// 6110c <pattern_main+0x10c>
+   6100a:	1242      	lrw      	r2, 0x61a5c	// 61110 <pattern_main+0x110>
+   6100c:	6082      	subu      	r2, r0
+   6100e:	e00002ad 	bsr      	0x61568	// 61568 <memset>
+   61012:	1261      	lrw      	r3, 0x61a50	// 61114 <pattern_main+0x114>
+   61014:	8c0c      	ld.h      	r0, (r4, 0x18)
+   61016:	9422      	ld.w      	r1, (r4, 0x8)
+   61018:	3200      	movi      	r2, 0
+   6101a:	b320      	st.w      	r1, (r3, 0)
+   6101c:	33c0      	movi      	r3, 192
+   6101e:	11bf      	lrw      	r5, 0x61a54	// 61118 <pattern_main+0x118>
+   61020:	11df      	lrw      	r6, 0x61a58	// 6111c <pattern_main+0x11c>
+   61022:	64c2      	cmpne      	r0, r3
+   61024:	ae40      	st.h      	r2, (r6, 0)
+   61026:	b580      	st.w      	r4, (r5, 0)
+   61028:	6d97      	mov      	r6, r5
+   6102a:	082c      	bt      	0x61082	// 61082 <pattern_main+0x82>
+   6102c:	94a4      	ld.w      	r5, (r4, 0x10)
+   6102e:	3101      	movi      	r1, 1
+   61030:	6c17      	mov      	r0, r5
+   61032:	9485      	ld.w      	r4, (r4, 0x14)
+   61034:	1b04      	addi      	r3, sp, 16
+   61036:	1a03      	addi      	r2, sp, 12
+   61038:	e0000329 	bsr      	0x6168a	// 6168a <act_test_parse_test_arg>
+   6103c:	9844      	ld.w      	r2, (sp, 0x10)
+   6103e:	9803      	ld.w      	r0, (sp, 0xc)
+   61040:	b841      	st.w      	r2, (sp, 0x4)
+   61042:	b802      	st.w      	r0, (sp, 0x8)
+   61044:	3303      	movi      	r3, 3
+   61046:	6c93      	mov      	r2, r4
+   61048:	b860      	st.w      	r3, (sp, 0)
+   6104a:	9821      	ld.w      	r1, (sp, 0x4)
+   6104c:	3305      	movi      	r3, 5
+   6104e:	9802      	ld.w      	r0, (sp, 0x8)
+   61050:	e00002f6 	bsr      	0x6163c	// 6163c <unicode_to_uint8_bytes>
+   61054:	e0000410 	bsr      	0x61874	// 61874 <att_get_test_mode>
+   61058:	3840      	cmpnei      	r0, 0
+   6105a:	0c0f      	bf      	0x61078	// 61078 <pattern_main+0x78>
+   6105c:	3102      	movi      	r1, 2
+   6105e:	6c17      	mov      	r0, r5
+   61060:	1b04      	addi      	r3, sp, 16
+   61062:	1a03      	addi      	r2, sp, 12
+   61064:	e0000313 	bsr      	0x6168a	// 6168a <act_test_parse_test_arg>
+   61068:	3203      	movi      	r2, 3
+   6106a:	9824      	ld.w      	r1, (sp, 0x10)
+   6106c:	b840      	st.w      	r2, (sp, 0)
+   6106e:	9803      	ld.w      	r0, (sp, 0xc)
+   61070:	3302      	movi      	r3, 2
+   61072:	6c93      	mov      	r2, r4
+   61074:	e00002e4 	bsr      	0x6163c	// 6163c <unicode_to_uint8_bytes>
+   61078:	9600      	ld.w      	r0, (r6, 0)
+   6107a:	9005      	ld.w      	r0, (r0, 0x14)
+   6107c:	e0000186 	bsr      	0x61388	// 61388 <act_test_modify_bt_addr>
+   61080:	0414      	br      	0x610a8	// 610a8 <pattern_main+0xa8>
+   61082:	3841      	cmpnei      	r0, 1
+   61084:	0814      	bt      	0x610ac	// 610ac <pattern_main+0xac>
+   61086:	3101      	movi      	r1, 1
+   61088:	9404      	ld.w      	r0, (r4, 0x10)
+   6108a:	94c5      	ld.w      	r6, (r4, 0x14)
+   6108c:	1b04      	addi      	r3, sp, 16
+   6108e:	1a03      	addi      	r2, sp, 12
+   61090:	e00002fd 	bsr      	0x6168a	// 6168a <act_test_parse_test_arg>
+   61094:	9824      	ld.w      	r1, (sp, 0x10)
+   61096:	9803      	ld.w      	r0, (sp, 0xc)
+   61098:	331e      	movi      	r3, 30
+   6109a:	6c9b      	mov      	r2, r6
+   6109c:	e0000292 	bsr      	0x615c0	// 615c0 <unicode_to_utf8_str>
+   610a0:	9520      	ld.w      	r1, (r5, 0)
+   610a2:	9105      	ld.w      	r0, (r1, 0x14)
+   610a4:	e00001d6 	bsr      	0x61450	// 61450 <act_test_modify_bt_name>
+   610a8:	1405      	addi      	sp, sp, 20
+   610aa:	1493      	pop      	r4-r6, r15
+   610ac:	3842      	cmpnei      	r0, 2
+   610ae:	0813      	bt      	0x610d4	// 610d4 <pattern_main+0xd4>
+   610b0:	9404      	ld.w      	r0, (r4, 0x10)
+   610b2:	3101      	movi      	r1, 1
+   610b4:	94c5      	ld.w      	r6, (r4, 0x14)
+   610b6:	1b04      	addi      	r3, sp, 16
+   610b8:	1a03      	addi      	r2, sp, 12
+   610ba:	e00002e8 	bsr      	0x6168a	// 6168a <act_test_parse_test_arg>
+   610be:	9824      	ld.w      	r1, (sp, 0x10)
+   610c0:	9803      	ld.w      	r0, (sp, 0xc)
+   610c2:	331e      	movi      	r3, 30
+   610c4:	6c9b      	mov      	r2, r6
+   610c6:	e000027d 	bsr      	0x615c0	// 615c0 <unicode_to_utf8_str>
+   610ca:	9560      	ld.w      	r3, (r5, 0)
+   610cc:	9305      	ld.w      	r0, (r3, 0x14)
+   610ce:	e0000231 	bsr      	0x61530	// 61530 <act_test_modify_bt_ble_name>
+   610d2:	07eb      	br      	0x610a8	// 610a8 <pattern_main+0xa8>
+   610d4:	31c7      	movi      	r1, 199
+   610d6:	6442      	cmpne      	r0, r1
+   610d8:	0818      	bt      	0x61108	// 61108 <pattern_main+0x108>
+   610da:	94c4      	ld.w      	r6, (r4, 0x10)
+   610dc:	9485      	ld.w      	r4, (r4, 0x14)
+   610de:	3209      	movi      	r2, 9
+   610e0:	3100      	movi      	r1, 0
+   610e2:	6c13      	mov      	r0, r4
+   610e4:	e0000242 	bsr      	0x61568	// 61568 <memset>
+   610e8:	3101      	movi      	r1, 1
+   610ea:	6c1b      	mov      	r0, r6
+   610ec:	1b04      	addi      	r3, sp, 16
+   610ee:	1a03      	addi      	r2, sp, 12
+   610f0:	e00002cd 	bsr      	0x6168a	// 6168a <act_test_parse_test_arg>
+   610f4:	3206      	movi      	r2, 6
+   610f6:	9824      	ld.w      	r1, (sp, 0x10)
+   610f8:	b840      	st.w      	r2, (sp, 0)
+   610fa:	9803      	ld.w      	r0, (sp, 0xc)
+   610fc:	3305      	movi      	r3, 5
+   610fe:	6c93      	mov      	r2, r4
+   61100:	e000029e 	bsr      	0x6163c	// 6163c <unicode_to_uint8_bytes>
+   61104:	9500      	ld.w      	r0, (r5, 0)
+   61106:	07ba      	br      	0x6107a	// 6107a <pattern_main+0x7a>
+   61108:	3000      	movi      	r0, 0
+   6110a:	07cf      	br      	0x610a8	// 610a8 <pattern_main+0xa8>
+   6110c:	00061a50 	.long	0x00061a50
+   61110:	00061a5c 	.long	0x00061a5c
+   61114:	00061a50 	.long	0x00061a50
+   61118:	00061a54 	.long	0x00061a54
+   6111c:	00061a58 	.long	0x00061a58
+
+00061120 <utf8str_to_unicode.constprop.4>:
+   61120:	14c4      	push      	r4-r7
+   61122:	1423      	subi      	sp, sp, 12
+   61124:	3502      	movi      	r5, 2
+   61126:	b842      	st.w      	r2, (sp, 0x8)
+   61128:	5966      	addi      	r3, r1, 2
+   6112a:	321e      	movi      	r2, 30
+   6112c:	b861      	st.w      	r3, (sp, 0x4)
+   6112e:	5a83      	subi      	r4, r2, 1
+   61130:	c7e42880 	btsti      	r4, 31
+   61134:	9821      	ld.w      	r1, (sp, 0x4)
+   61136:	2901      	subi      	r1, 2
+   61138:	5d67      	subi      	r3, r5, 2
+   6113a:	b820      	st.w      	r1, (sp, 0)
+   6113c:	080b      	bt      	0x61152	// 61152 <utf8str_to_unicode.constprop.4+0x32>
+   6113e:	8020      	ld.b      	r1, (r0, 0)
+   61140:	74c6      	sextb      	r3, r1
+   61142:	c7e32880 	btsti      	r3, 31
+   61146:	081a      	bt      	0x6117a	// 6117a <utf8str_to_unicode.constprop.4+0x5a>
+   61148:	9840      	ld.w      	r2, (sp, 0)
+   6114a:	3940      	cmpnei      	r1, 0
+   6114c:	aa20      	st.h      	r1, (r2, 0)
+   6114e:	080f      	bt      	0x6116c	// 6116c <utf8str_to_unicode.constprop.4+0x4c>
+   61150:	6cd7      	mov      	r3, r5
+   61152:	e4032003 	andi      	r0, r3, 3
+   61156:	3840      	cmpnei      	r0, 0
+   61158:	0c05      	bf      	0x61162	// 61162 <utf8str_to_unicode.constprop.4+0x42>
+   6115a:	3400      	movi      	r4, 0
+   6115c:	9820      	ld.w      	r1, (sp, 0)
+   6115e:	2301      	addi      	r3, 2
+   61160:	a981      	st.h      	r4, (r1, 0x2)
+   61162:	9842      	ld.w      	r2, (sp, 0x8)
+   61164:	3000      	movi      	r0, 0
+   61166:	b260      	st.w      	r3, (r2, 0)
+   61168:	1403      	addi      	sp, sp, 12
+   6116a:	1484      	pop      	r4-r7
+   6116c:	2000      	addi      	r0, 1
+   6116e:	9821      	ld.w      	r1, (sp, 0x4)
+   61170:	2101      	addi      	r1, 2
+   61172:	b821      	st.w      	r1, (sp, 0x4)
+   61174:	2501      	addi      	r5, 2
+   61176:	6c93      	mov      	r2, r4
+   61178:	07db      	br      	0x6112e	// 6112e <utf8str_to_unicode.constprop.4+0xe>
+   6117a:	e461303f 	andni      	r3, r1, 63
+   6117e:	3480      	movi      	r4, 128
+   61180:	650e      	cmpne      	r3, r4
+   61182:	0c34      	bf      	0x611ea	// 611ea <utf8str_to_unicode.constprop.4+0xca>
+   61184:	5a87      	subi      	r4, r2, 2
+   61186:	c7e42880 	btsti      	r4, 31
+   6118a:	0830      	bt      	0x611ea	// 611ea <utf8str_to_unicode.constprop.4+0xca>
+   6118c:	80e1      	ld.b      	r7, (r0, 0x1)
+   6118e:	e467303f 	andni      	r3, r7, 63
+   61192:	3680      	movi      	r6, 128
+   61194:	658e      	cmpne      	r3, r6
+   61196:	082a      	bt      	0x611ea	// 611ea <utf8str_to_unicode.constprop.4+0xca>
+   61198:	e4e7203f 	andi      	r7, r7, 63
+   6119c:	4166      	lsli      	r3, r1, 6
+   6119e:	6cdc      	or      	r3, r7
+   611a0:	e4e12020 	andi      	r7, r1, 32
+   611a4:	3f40      	cmpnei      	r7, 0
+   611a6:	0809      	bt      	0x611b8	// 611b8 <utf8str_to_unicode.constprop.4+0x98>
+   611a8:	e42327ff 	andi      	r1, r3, 2047
+   611ac:	9860      	ld.w      	r3, (sp, 0)
+   611ae:	3940      	cmpnei      	r1, 0
+   611b0:	ab20      	st.h      	r1, (r3, 0)
+   611b2:	0fcf      	bf      	0x61150	// 61150 <utf8str_to_unicode.constprop.4+0x30>
+   611b4:	2001      	addi      	r0, 2
+   611b6:	07dc      	br      	0x6116e	// 6116e <utf8str_to_unicode.constprop.4+0x4e>
+   611b8:	5a8b      	subi      	r4, r2, 3
+   611ba:	c7e42880 	btsti      	r4, 31
+   611be:	0816      	bt      	0x611ea	// 611ea <utf8str_to_unicode.constprop.4+0xca>
+   611c0:	8042      	ld.b      	r2, (r0, 0x2)
+   611c2:	e4e2303f 	andni      	r7, r2, 63
+   611c6:	3680      	movi      	r6, 128
+   611c8:	659e      	cmpne      	r7, r6
+   611ca:	0810      	bt      	0x611ea	// 611ea <utf8str_to_unicode.constprop.4+0xca>
+   611cc:	e4212010 	andi      	r1, r1, 16
+   611d0:	4366      	lsli      	r3, r3, 6
+   611d2:	3940      	cmpnei      	r1, 0
+   611d4:	e442203f 	andi      	r2, r2, 63
+   611d8:	6cc8      	or      	r3, r2
+   611da:	0808      	bt      	0x611ea	// 611ea <utf8str_to_unicode.constprop.4+0xca>
+   611dc:	74cd      	zexth      	r3, r3
+   611de:	9840      	ld.w      	r2, (sp, 0)
+   611e0:	3b40      	cmpnei      	r3, 0
+   611e2:	aa60      	st.h      	r3, (r2, 0)
+   611e4:	0fb6      	bf      	0x61150	// 61150 <utf8str_to_unicode.constprop.4+0x30>
+   611e6:	2002      	addi      	r0, 3
+   611e8:	07c3      	br      	0x6116e	// 6116e <utf8str_to_unicode.constprop.4+0x4e>
+   611ea:	3000      	movi      	r0, 0
+   611ec:	2800      	subi      	r0, 1
+   611ee:	07bd      	br      	0x61168	// 61168 <utf8str_to_unicode.constprop.4+0x48>
+
+000611f0 <act_test_report_modify_bt_addr_result>:
+   611f0:	14d3      	push      	r4-r6, r15
+   611f2:	1426      	subi      	sp, sp, 24
+   611f4:	3210      	movi      	r2, 16
+   611f6:	3100      	movi      	r1, 0
+   611f8:	6d83      	mov      	r6, r0
+   611fa:	1802      	addi      	r0, sp, 8
+   611fc:	e00001b6 	bsr      	0x61568	// 61568 <memset>
+   61200:	3206      	movi      	r2, 6
+   61202:	3000      	movi      	r0, 0
+   61204:	1902      	addi      	r1, sp, 8
+   61206:	e0000323 	bsr      	0x6184c	// 6184c <get_nvram_db_data>
+   6120a:	3840      	cmpnei      	r0, 0
+   6120c:	0c04      	bf      	0x61214	// 61214 <act_test_report_modify_bt_addr_result+0x24>
+   6120e:	1213      	lrw      	r0, 0x61984	// 61358 <act_test_report_modify_bt_addr_result+0x168>
+   61210:	e00002da 	bsr      	0x617c4	// 617c4 <printk>
+   61214:	3206      	movi      	r2, 6
+   61216:	6c1b      	mov      	r0, r6
+   61218:	1902      	addi      	r1, sp, 8
+   6121a:	e00001ad 	bsr      	0x61574	// 61574 <memcmp>
+   6121e:	3840      	cmpnei      	r0, 0
+   61220:	0895      	bt      	0x6134a	// 6134a <act_test_report_modify_bt_addr_result+0x15a>
+   61222:	3200      	movi      	r2, 0
+   61224:	3100      	movi      	r1, 0
+   61226:	120e      	lrw      	r0, 0x619c7	// 6135c <act_test_report_modify_bt_addr_result+0x16c>
+   61228:	3501      	movi      	r5, 1
+   6122a:	e00002e5 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   6122e:	d82e000d 	ld.b      	r1, (sp, 0xd)
+   61232:	3201      	movi      	r2, 1
+   61234:	120b      	lrw      	r0, 0x61997	// 61360 <act_test_report_modify_bt_addr_result+0x170>
+   61236:	e00002df 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   6123a:	d82e000c 	ld.b      	r1, (sp, 0xc)
+   6123e:	3201      	movi      	r2, 1
+   61240:	1209      	lrw      	r0, 0x6199f	// 61364 <act_test_report_modify_bt_addr_result+0x174>
+   61242:	e00002d9 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   61246:	d82e000b 	ld.b      	r1, (sp, 0xb)
+   6124a:	3201      	movi      	r2, 1
+   6124c:	1207      	lrw      	r0, 0x619a7	// 61368 <act_test_report_modify_bt_addr_result+0x178>
+   6124e:	e00002d3 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   61252:	d82e000a 	ld.b      	r1, (sp, 0xa)
+   61256:	3201      	movi      	r2, 1
+   61258:	1205      	lrw      	r0, 0x619af	// 6136c <act_test_report_modify_bt_addr_result+0x17c>
+   6125a:	e00002cd 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   6125e:	d82e0009 	ld.b      	r1, (sp, 0x9)
+   61262:	3201      	movi      	r2, 1
+   61264:	1203      	lrw      	r0, 0x619b7	// 61370 <act_test_report_modify_bt_addr_result+0x180>
+   61266:	e00002c7 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   6126a:	d82e0008 	ld.b      	r1, (sp, 0x8)
+   6126e:	3201      	movi      	r2, 1
+   61270:	1201      	lrw      	r0, 0x619bf	// 61374 <act_test_report_modify_bt_addr_result+0x184>
+   61272:	e00002c1 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   61276:	e00002ff 	bsr      	0x61874	// 61874 <att_get_test_mode>
+   6127a:	1260      	lrw      	r3, 0x61a54	// 61378 <act_test_report_modify_bt_addr_result+0x188>
+   6127c:	3840      	cmpnei      	r0, 0
+   6127e:	0c60      	bf      	0x6133e	// 6133e <act_test_report_modify_bt_addr_result+0x14e>
+   61280:	9320      	ld.w      	r1, (r3, 0)
+   61282:	119f      	lrw      	r4, 0x60100	// 6137c <act_test_report_modify_bt_addr_result+0x18c>
+   61284:	894c      	ld.h      	r2, (r1, 0x18)
+   61286:	3300      	movi      	r3, 0
+   61288:	ac43      	st.h      	r2, (r4, 0x6)
+   6128a:	a4a8      	st.b      	r5, (r4, 0x8)
+   6128c:	e40e0005 	addi      	r0, sp, 6
+   61290:	dc6e1003 	st.h      	r3, (sp, 0x6)
+   61294:	b800      	st.w      	r0, (sp, 0)
+   61296:	117b      	lrw      	r3, 0x6010a	// 61380 <act_test_report_modify_bt_addr_result+0x190>
+   61298:	3206      	movi      	r2, 6
+   6129a:	3105      	movi      	r1, 5
+   6129c:	1802      	addi      	r0, sp, 8
+   6129e:	e0000243 	bsr      	0x61724	// 61724 <bytes_to_unicode>
+   612a2:	d82e1003 	ld.h      	r1, (sp, 0x6)
+   612a6:	5942      	addi      	r2, r1, 1
+   612a8:	2103      	addi      	r1, 4
+   612aa:	74c9      	zexth      	r3, r2
+   612ac:	4101      	lsli      	r0, r1, 1
+   612ae:	312c      	movi      	r1, 44
+   612b0:	5c40      	addu      	r2, r4, r0
+   612b2:	dc6e1003 	st.h      	r3, (sp, 0x6)
+   612b6:	aa21      	st.h      	r1, (r2, 0x2)
+   612b8:	e44e0005 	addi      	r2, sp, 6
+   612bc:	3100      	movi      	r1, 0
+   612be:	b840      	st.w      	r2, (sp, 0)
+   612c0:	3201      	movi      	r2, 1
+   612c2:	1110      	lrw      	r0, 0x6010a	// 61380 <act_test_report_modify_bt_addr_result+0x190>
+   612c4:	4361      	lsli      	r3, r3, 1
+   612c6:	60c0      	addu      	r3, r0
+   612c8:	5e16      	addi      	r0, r6, 6
+   612ca:	e000022d 	bsr      	0x61724	// 61724 <bytes_to_unicode>
+   612ce:	d82e1003 	ld.h      	r1, (sp, 0x6)
+   612d2:	5962      	addi      	r3, r1, 1
+   612d4:	2103      	addi      	r1, 4
+   612d6:	740d      	zexth      	r0, r3
+   612d8:	4141      	lsli      	r2, r1, 1
+   612da:	312c      	movi      	r1, 44
+   612dc:	5c68      	addu      	r3, r4, r2
+   612de:	dc0e1003 	st.h      	r0, (sp, 0x6)
+   612e2:	1148      	lrw      	r2, 0x6010a	// 61380 <act_test_report_modify_bt_addr_result+0x190>
+   612e4:	ab21      	st.h      	r1, (r3, 0x2)
+   612e6:	4001      	lsli      	r0, r0, 1
+   612e8:	e42e0005 	addi      	r1, sp, 6
+   612ec:	5868      	addu      	r3, r0, r2
+   612ee:	b820      	st.w      	r1, (sp, 0)
+   612f0:	3201      	movi      	r2, 1
+   612f2:	3100      	movi      	r1, 0
+   612f4:	5e1a      	addi      	r0, r6, 7
+   612f6:	e0000217 	bsr      	0x61724	// 61724 <bytes_to_unicode>
+   612fa:	d84e1003 	ld.h      	r2, (sp, 0x6)
+   612fe:	5a0e      	addi      	r0, r2, 4
+   61300:	4021      	lsli      	r1, r0, 1
+   61302:	3000      	movi      	r0, 0
+   61304:	6050      	addu      	r1, r4
+   61306:	5a62      	addi      	r3, r2, 1
+   61308:	74cd      	zexth      	r3, r3
+   6130a:	dc6e1003 	st.h      	r3, (sp, 0x6)
+   6130e:	a901      	st.h      	r0, (r1, 0x2)
+   61310:	e4232001 	andi      	r1, r3, 1
+   61314:	3940      	cmpnei      	r1, 0
+   61316:	0c09      	bf      	0x61328	// 61328 <act_test_report_modify_bt_addr_result+0x138>
+   61318:	2201      	addi      	r2, 2
+   6131a:	dc4e1003 	st.h      	r2, (sp, 0x6)
+   6131e:	2303      	addi      	r3, 4
+   61320:	4341      	lsli      	r2, r3, 1
+   61322:	3300      	movi      	r3, 0
+   61324:	6108      	addu      	r4, r2
+   61326:	ac61      	st.h      	r3, (r4, 0x2)
+   61328:	d80e1003 	ld.h      	r0, (sp, 0x6)
+   6132c:	2001      	addi      	r0, 2
+   6132e:	4021      	lsli      	r1, r0, 1
+   61330:	7445      	zexth      	r1, r1
+   61332:	1013      	lrw      	r0, 0x60100	// 6137c <act_test_report_modify_bt_addr_result+0x18c>
+   61334:	e0000226 	bsr      	0x61780	// 61780 <act_test_report_result>
+   61338:	6c17      	mov      	r0, r5
+   6133a:	1406      	addi      	sp, sp, 24
+   6133c:	1493      	pop      	r4-r6, r15
+   6133e:	9300      	ld.w      	r0, (r3, 0)
+   61340:	882c      	ld.h      	r1, (r0, 0x18)
+   61342:	6c17      	mov      	r0, r5
+   61344:	e000026a 	bsr      	0x61818	// 61818 <act_test_report_test_log>
+   61348:	07f8      	br      	0x61338	// 61338 <act_test_report_modify_bt_addr_result+0x148>
+   6134a:	3200      	movi      	r2, 0
+   6134c:	3100      	movi      	r1, 0
+   6134e:	100e      	lrw      	r0, 0x619d9	// 61384 <act_test_report_modify_bt_addr_result+0x194>
+   61350:	3500      	movi      	r5, 0
+   61352:	e0000251 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   61356:	076c      	br      	0x6122e	// 6122e <act_test_report_modify_bt_addr_result+0x3e>
+   61358:	00061984 	.long	0x00061984
+   6135c:	000619c7 	.long	0x000619c7
+   61360:	00061997 	.long	0x00061997
+   61364:	0006199f 	.long	0x0006199f
+   61368:	000619a7 	.long	0x000619a7
+   6136c:	000619af 	.long	0x000619af
+   61370:	000619b7 	.long	0x000619b7
+   61374:	000619bf 	.long	0x000619bf
+   61378:	00061a54 	.long	0x00061a54
+   6137c:	00060100 	.long	0x00060100
+   61380:	0006010a 	.long	0x0006010a
+   61384:	000619d9 	.long	0x000619d9
+
+00061388 <act_test_modify_bt_addr>:
+   61388:	14d2      	push      	r4-r5, r15
+   6138a:	6c43      	mov      	r1, r0
+   6138c:	6d43      	mov      	r5, r0
+   6138e:	3206      	movi      	r2, 6
+   61390:	3000      	movi      	r0, 0
+   61392:	e0000267 	bsr      	0x61860	// 61860 <set_nvram_db_data>
+   61396:	3840      	cmpnei      	r0, 0
+   61398:	0c0a      	bf      	0x613ac	// 613ac <act_test_modify_bt_addr+0x24>
+   6139a:	1006      	lrw      	r0, 0x618fc	// 613b0 <act_test_modify_bt_addr+0x28>
+   6139c:	3400      	movi      	r4, 0
+   6139e:	e0000213 	bsr      	0x617c4	// 617c4 <printk>
+   613a2:	6c17      	mov      	r0, r5
+   613a4:	e3ffff26 	bsr      	0x611f0	// 611f0 <act_test_report_modify_bt_addr_result>
+   613a8:	7410      	zextb      	r0, r4
+   613aa:	1492      	pop      	r4-r5, r15
+   613ac:	3401      	movi      	r4, 1
+   613ae:	07fa      	br      	0x613a2	// 613a2 <act_test_modify_bt_addr+0x1a>
+   613b0:	000618fc 	.long	0x000618fc
+
+000613b4 <act_test_report_modify_bt_name_result>:
+   613b4:	14d2      	push      	r4-r5, r15
+   613b6:	1429      	subi      	sp, sp, 36
+   613b8:	6d47      	mov      	r5, r1
+   613ba:	321e      	movi      	r2, 30
+   613bc:	3100      	movi      	r1, 0
+   613be:	6d03      	mov      	r4, r0
+   613c0:	1801      	addi      	r0, sp, 4
+   613c2:	e00000d3 	bsr      	0x61568	// 61568 <memset>
+   613c6:	3300      	movi      	r3, 0
+   613c8:	321e      	movi      	r2, 30
+   613ca:	3001      	movi      	r0, 1
+   613cc:	b860      	st.w      	r3, (sp, 0)
+   613ce:	1901      	addi      	r1, sp, 4
+   613d0:	e000023e 	bsr      	0x6184c	// 6184c <get_nvram_db_data>
+   613d4:	3840      	cmpnei      	r0, 0
+   613d6:	0c04      	bf      	0x613de	// 613de <act_test_report_modify_bt_name_result+0x2a>
+   613d8:	1019      	lrw      	r0, 0x619ef	// 6143c <act_test_report_modify_bt_name_result+0x88>
+   613da:	e00001f5 	bsr      	0x617c4	// 617c4 <printk>
+   613de:	6c97      	mov      	r2, r5
+   613e0:	6c13      	mov      	r0, r4
+   613e2:	1901      	addi      	r1, sp, 4
+   613e4:	e00000c8 	bsr      	0x61574	// 61574 <memcmp>
+   613e8:	3840      	cmpnei      	r0, 0
+   613ea:	0822      	bt      	0x6142e	// 6142e <act_test_report_modify_bt_name_result+0x7a>
+   613ec:	3200      	movi      	r2, 0
+   613ee:	3100      	movi      	r1, 0
+   613f0:	1014      	lrw      	r0, 0x61a02	// 61440 <act_test_report_modify_bt_name_result+0x8c>
+   613f2:	3401      	movi      	r4, 1
+   613f4:	e0000200 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   613f8:	e000023e 	bsr      	0x61874	// 61874 <att_get_test_mode>
+   613fc:	3840      	cmpnei      	r0, 0
+   613fe:	0c13      	bf      	0x61424	// 61424 <act_test_report_modify_bt_name_result+0x70>
+   61400:	10b1      	lrw      	r5, 0x60100	// 61444 <act_test_report_modify_bt_name_result+0x90>
+   61402:	3001      	movi      	r0, 1
+   61404:	1031      	lrw      	r1, 0x6010a	// 61448 <act_test_report_modify_bt_name_result+0x94>
+   61406:	ad03      	st.h      	r0, (r5, 0x6)
+   61408:	a588      	st.b      	r4, (r5, 0x8)
+   6140a:	6cbb      	mov      	r2, sp
+   6140c:	1801      	addi      	r0, sp, 4
+   6140e:	e3fffe89 	bsr      	0x61120	// 61120 <utf8str_to_unicode.constprop.4>
+   61412:	9820      	ld.w      	r1, (sp, 0)
+   61414:	6c17      	mov      	r0, r5
+   61416:	2103      	addi      	r1, 4
+   61418:	7445      	zexth      	r1, r1
+   6141a:	e00001b3 	bsr      	0x61780	// 61780 <act_test_report_result>
+   6141e:	6c13      	mov      	r0, r4
+   61420:	1409      	addi      	sp, sp, 36
+   61422:	1492      	pop      	r4-r5, r15
+   61424:	3101      	movi      	r1, 1
+   61426:	6c13      	mov      	r0, r4
+   61428:	e00001f8 	bsr      	0x61818	// 61818 <act_test_report_test_log>
+   6142c:	07f9      	br      	0x6141e	// 6141e <act_test_report_modify_bt_name_result+0x6a>
+   6142e:	3200      	movi      	r2, 0
+   61430:	3100      	movi      	r1, 0
+   61432:	1007      	lrw      	r0, 0x61a14	// 6144c <act_test_report_modify_bt_name_result+0x98>
+   61434:	3400      	movi      	r4, 0
+   61436:	e00001df 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   6143a:	07df      	br      	0x613f8	// 613f8 <act_test_report_modify_bt_name_result+0x44>
+   6143c:	000619ef 	.long	0x000619ef
+   61440:	00061a02 	.long	0x00061a02
+   61444:	00060100 	.long	0x00060100
+   61448:	0006010a 	.long	0x0006010a
+   6144c:	00061a14 	.long	0x00061a14
+
+00061450 <act_test_modify_bt_name>:
+   61450:	14d3      	push      	r4-r6, r15
+   61452:	6c43      	mov      	r1, r0
+   61454:	6d43      	mov      	r5, r0
+   61456:	100e      	lrw      	r0, 0x61925	// 6148c <act_test_modify_bt_name+0x3c>
+   61458:	e00001b6 	bsr      	0x617c4	// 617c4 <printk>
+   6145c:	6c17      	mov      	r0, r5
+   6145e:	e0000092 	bsr      	0x61582	// 61582 <strlen>
+   61462:	321e      	movi      	r2, 30
+   61464:	5882      	addi      	r4, r0, 1
+   61466:	6c57      	mov      	r1, r5
+   61468:	3001      	movi      	r0, 1
+   6146a:	7510      	zextb      	r4, r4
+   6146c:	e00001fa 	bsr      	0x61860	// 61860 <set_nvram_db_data>
+   61470:	3840      	cmpnei      	r0, 0
+   61472:	0c0b      	bf      	0x61488	// 61488 <act_test_modify_bt_name+0x38>
+   61474:	1007      	lrw      	r0, 0x61932	// 61490 <act_test_modify_bt_name+0x40>
+   61476:	3600      	movi      	r6, 0
+   61478:	e00001a6 	bsr      	0x617c4	// 617c4 <printk>
+   6147c:	7451      	zexth      	r1, r4
+   6147e:	6c17      	mov      	r0, r5
+   61480:	e3ffff9a 	bsr      	0x613b4	// 613b4 <act_test_report_modify_bt_name_result>
+   61484:	7418      	zextb      	r0, r6
+   61486:	1493      	pop      	r4-r6, r15
+   61488:	3601      	movi      	r6, 1
+   6148a:	07f9      	br      	0x6147c	// 6147c <act_test_modify_bt_name+0x2c>
+   6148c:	00061925 	.long	0x00061925
+   61490:	00061932 	.long	0x00061932
+
+00061494 <act_test_report_modify_ble_name_result>:
+   61494:	14d2      	push      	r4-r5, r15
+   61496:	1429      	subi      	sp, sp, 36
+   61498:	6d03      	mov      	r4, r0
+   6149a:	3300      	movi      	r3, 0
+   6149c:	321e      	movi      	r2, 30
+   6149e:	3002      	movi      	r0, 2
+   614a0:	6d47      	mov      	r5, r1
+   614a2:	b860      	st.w      	r3, (sp, 0)
+   614a4:	1901      	addi      	r1, sp, 4
+   614a6:	e00001d3 	bsr      	0x6184c	// 6184c <get_nvram_db_data>
+   614aa:	3840      	cmpnei      	r0, 0
+   614ac:	0c04      	bf      	0x614b4	// 614b4 <act_test_report_modify_ble_name_result+0x20>
+   614ae:	101c      	lrw      	r0, 0x61946	// 6151c <act_test_report_modify_ble_name_result+0x88>
+   614b0:	e000018a 	bsr      	0x617c4	// 617c4 <printk>
+   614b4:	6c97      	mov      	r2, r5
+   614b6:	6c13      	mov      	r0, r4
+   614b8:	1901      	addi      	r1, sp, 4
+   614ba:	e000005d 	bsr      	0x61574	// 61574 <memcmp>
+   614be:	3840      	cmpnei      	r0, 0
+   614c0:	0826      	bt      	0x6150c	// 6150c <act_test_report_modify_ble_name_result+0x78>
+   614c2:	3200      	movi      	r2, 0
+   614c4:	3100      	movi      	r1, 0
+   614c6:	1017      	lrw      	r0, 0x6195a	// 61520 <act_test_report_modify_ble_name_result+0x8c>
+   614c8:	3401      	movi      	r4, 1
+   614ca:	e0000195 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   614ce:	3200      	movi      	r2, 0
+   614d0:	3100      	movi      	r1, 0
+   614d2:	1801      	addi      	r0, sp, 4
+   614d4:	e0000190 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   614d8:	e00001ce 	bsr      	0x61874	// 61874 <att_get_test_mode>
+   614dc:	3840      	cmpnei      	r0, 0
+   614de:	0c12      	bf      	0x61502	// 61502 <act_test_report_modify_ble_name_result+0x6e>
+   614e0:	10b1      	lrw      	r5, 0x60100	// 61524 <act_test_report_modify_ble_name_result+0x90>
+   614e2:	3002      	movi      	r0, 2
+   614e4:	1031      	lrw      	r1, 0x6010a	// 61528 <act_test_report_modify_ble_name_result+0x94>
+   614e6:	ad03      	st.h      	r0, (r5, 0x6)
+   614e8:	a588      	st.b      	r4, (r5, 0x8)
+   614ea:	6cbb      	mov      	r2, sp
+   614ec:	1801      	addi      	r0, sp, 4
+   614ee:	e3fffe19 	bsr      	0x61120	// 61120 <utf8str_to_unicode.constprop.4>
+   614f2:	9820      	ld.w      	r1, (sp, 0)
+   614f4:	6c17      	mov      	r0, r5
+   614f6:	2103      	addi      	r1, 4
+   614f8:	7445      	zexth      	r1, r1
+   614fa:	e0000143 	bsr      	0x61780	// 61780 <act_test_report_result>
+   614fe:	1409      	addi      	sp, sp, 36
+   61500:	1492      	pop      	r4-r5, r15
+   61502:	3102      	movi      	r1, 2
+   61504:	6c13      	mov      	r0, r4
+   61506:	e0000189 	bsr      	0x61818	// 61818 <act_test_report_test_log>
+   6150a:	07fa      	br      	0x614fe	// 614fe <act_test_report_modify_ble_name_result+0x6a>
+   6150c:	3200      	movi      	r2, 0
+   6150e:	3100      	movi      	r1, 0
+   61510:	1007      	lrw      	r0, 0x6196d	// 6152c <act_test_report_modify_ble_name_result+0x98>
+   61512:	3400      	movi      	r4, 0
+   61514:	e0000170 	bsr      	0x617f4	// 617f4 <att_write_test_info>
+   61518:	07db      	br      	0x614ce	// 614ce <act_test_report_modify_ble_name_result+0x3a>
+   6151a:	0000      	bkpt
+   6151c:	00061946 	.long	0x00061946
+   61520:	0006195a 	.long	0x0006195a
+   61524:	00060100 	.long	0x00060100
+   61528:	0006010a 	.long	0x0006010a
+   6152c:	0006196d 	.long	0x0006196d
+
+00061530 <act_test_modify_bt_ble_name>:
+   61530:	14d3      	push      	r4-r6, r15
+   61532:	6d43      	mov      	r5, r0
+   61534:	e0000027 	bsr      	0x61582	// 61582 <strlen>
+   61538:	321e      	movi      	r2, 30
+   6153a:	5882      	addi      	r4, r0, 1
+   6153c:	6c57      	mov      	r1, r5
+   6153e:	3002      	movi      	r0, 2
+   61540:	7510      	zextb      	r4, r4
+   61542:	e000018f 	bsr      	0x61860	// 61860 <set_nvram_db_data>
+   61546:	3840      	cmpnei      	r0, 0
+   61548:	0c0b      	bf      	0x6155e	// 6155e <act_test_modify_bt_ble_name+0x2e>
+   6154a:	1007      	lrw      	r0, 0x61910	// 61564 <act_test_modify_bt_ble_name+0x34>
+   6154c:	3600      	movi      	r6, 0
+   6154e:	e000013b 	bsr      	0x617c4	// 617c4 <printk>
+   61552:	6c17      	mov      	r0, r5
+   61554:	7451      	zexth      	r1, r4
+   61556:	e3ffff9f 	bsr      	0x61494	// 61494 <act_test_report_modify_ble_name_result>
+   6155a:	7418      	zextb      	r0, r6
+   6155c:	1493      	pop      	r4-r6, r15
+   6155e:	3601      	movi      	r6, 1
+   61560:	07f9      	br      	0x61552	// 61552 <act_test_modify_bt_ble_name+0x22>
+   61562:	0000      	bkpt
+   61564:	00061910 	.long	0x00061910
+
+00061568 <memset>:
+   61568:	14d0      	push      	r15
+   6156a:	33a4      	movi      	r3, 164
+   6156c:	4362      	lsli      	r3, r3, 2
+   6156e:	9361      	ld.w      	r3, (r3, 0x4)
+   61570:	7bcd      	jsr      	r3
+   61572:	1490      	pop      	r15
+
+00061574 <memcmp>:
+   61574:	14d0      	push      	r15
+   61576:	33a4      	movi      	r3, 164
+   61578:	4362      	lsli      	r3, r3, 2
+   6157a:	d863204d 	ld.w      	r3, (r3, 0x134)
+   6157e:	7bcd      	jsr      	r3
+   61580:	1490      	pop      	r15
+
+00061582 <strlen>:
+   61582:	14d0      	push      	r15
+   61584:	33a4      	movi      	r3, 164
+   61586:	4322      	lsli      	r1, r3, 2
+   61588:	d8412055 	ld.w      	r2, (r1, 0x154)
+   6158c:	7bc9      	jsr      	r2
+   6158e:	1490      	pop      	r15
+
+00061590 <unicode_to_uint8>:
+   61590:	e460102f 	subi      	r3, r0, 48
+   61594:	748d      	zexth      	r2, r3
+   61596:	3a09      	cmphsi      	r2, 10
+   61598:	0803      	bt      	0x6159e	// 6159e <unicode_to_uint8+0xe>
+   6159a:	740c      	zextb      	r0, r3
+   6159c:	783c      	rts
+   6159e:	e4201040 	subi      	r1, r0, 65
+   615a2:	74c5      	zexth      	r3, r1
+   615a4:	3b05      	cmphsi      	r3, 6
+   615a6:	0804      	bt      	0x615ae	// 615ae <unicode_to_uint8+0x1e>
+   615a8:	2836      	subi      	r0, 55
+   615aa:	7400      	zextb      	r0, r0
+   615ac:	07f8      	br      	0x6159c	// 6159c <unicode_to_uint8+0xc>
+   615ae:	e4401060 	subi      	r2, r0, 97
+   615b2:	7449      	zexth      	r1, r2
+   615b4:	3905      	cmphsi      	r1, 6
+   615b6:	0803      	bt      	0x615bc	// 615bc <unicode_to_uint8+0x2c>
+   615b8:	2856      	subi      	r0, 87
+   615ba:	07f8      	br      	0x615aa	// 615aa <unicode_to_uint8+0x1a>
+   615bc:	3000      	movi      	r0, 0
+   615be:	07ef      	br      	0x6159c	// 6159c <unicode_to_uint8+0xc>
+
+000615c0 <unicode_to_utf8_str>:
+   615c0:	14c4      	push      	r4-r7
+   615c2:	1422      	subi      	sp, sp, 8
+   615c4:	3500      	movi      	r5, 0
+   615c6:	b861      	st.w      	r3, (sp, 0x4)
+   615c8:	b820      	st.w      	r1, (sp, 0)
+   615ca:	3700      	movi      	r7, 0
+   615cc:	3100      	movi      	r1, 0
+   615ce:	3600      	movi      	r6, 0
+   615d0:	2f1f      	subi      	r7, 32
+   615d2:	297f      	subi      	r1, 128
+   615d4:	2e3f      	subi      	r6, 64
+   615d6:	9860      	ld.w      	r3, (sp, 0)
+   615d8:	64c2      	cmpne      	r0, r3
+   615da:	0806      	bt      	0x615e6	// 615e6 <unicode_to_utf8_str+0x26>
+   615dc:	3000      	movi      	r0, 0
+   615de:	a200      	st.b      	r0, (r2, 0)
+   615e0:	3001      	movi      	r0, 1
+   615e2:	1402      	addi      	sp, sp, 8
+   615e4:	1484      	pop      	r4-r7
+   615e6:	8860      	ld.h      	r3, (r0, 0)
+   615e8:	e48337ff 	andni      	r4, r3, 2047
+   615ec:	3c40      	cmpnei      	r4, 0
+   615ee:	0819      	bt      	0x61620	// 61620 <unicode_to_utf8_str+0x60>
+   615f0:	e483307f 	andni      	r4, r3, 127
+   615f4:	3c40      	cmpnei      	r4, 0
+   615f6:	080c      	bt      	0x6160e	// 6160e <unicode_to_utf8_str+0x4e>
+   615f8:	a260      	st.b      	r3, (r2, 0)
+   615fa:	3301      	movi      	r3, 1
+   615fc:	9881      	ld.w      	r4, (sp, 0x4)
+   615fe:	614c      	addu      	r5, r3
+   61600:	6550      	cmphs      	r4, r5
+   61602:	2001      	addi      	r0, 2
+   61604:	0c03      	bf      	0x6160a	// 6160a <unicode_to_utf8_str+0x4a>
+   61606:	608c      	addu      	r2, r3
+   61608:	07e7      	br      	0x615d6	// 615d6 <unicode_to_utf8_str+0x16>
+   6160a:	3000      	movi      	r0, 0
+   6160c:	07eb      	br      	0x615e2	// 615e2 <unicode_to_utf8_str+0x22>
+   6160e:	4b86      	lsri      	r4, r3, 6
+   61610:	e463203f 	andi      	r3, r3, 63
+   61614:	6cc4      	or      	r3, r1
+   61616:	6d18      	or      	r4, r6
+   61618:	a261      	st.b      	r3, (r2, 0x1)
+   6161a:	a280      	st.b      	r4, (r2, 0)
+   6161c:	3302      	movi      	r3, 2
+   6161e:	07ef      	br      	0x615fc	// 615fc <unicode_to_utf8_str+0x3c>
+   61620:	4b8c      	lsri      	r4, r3, 12
+   61622:	6d1c      	or      	r4, r7
+   61624:	a280      	st.b      	r4, (r2, 0)
+   61626:	4b86      	lsri      	r4, r3, 6
+   61628:	e484203f 	andi      	r4, r4, 63
+   6162c:	e463203f 	andi      	r3, r3, 63
+   61630:	6cc4      	or      	r3, r1
+   61632:	6d04      	or      	r4, r1
+   61634:	a262      	st.b      	r3, (r2, 0x2)
+   61636:	a281      	st.b      	r4, (r2, 0x1)
+   61638:	3303      	movi      	r3, 3
+   6163a:	07e1      	br      	0x615fc	// 615fc <unicode_to_utf8_str+0x3c>
+
+0006163c <unicode_to_uint8_bytes>:
+   6163c:	14d4      	push      	r4-r7, r15
+   6163e:	1423      	subi      	sp, sp, 12
+   61640:	6d83      	mov      	r6, r0
+   61642:	6d0f      	mov      	r4, r3
+   61644:	d80e0020 	ld.b      	r0, (sp, 0x20)
+   61648:	586d      	subu      	r3, r0, r3
+   6164a:	740c      	zextb      	r0, r3
+   6164c:	b800      	st.w      	r0, (sp, 0)
+   6164e:	645a      	cmpne      	r6, r1
+   61650:	0804      	bt      	0x61658	// 61658 <unicode_to_uint8_bytes+0x1c>
+   61652:	3001      	movi      	r0, 1
+   61654:	1403      	addi      	sp, sp, 12
+   61656:	1494      	pop      	r4-r7, r15
+   61658:	8e00      	ld.h      	r0, (r6, 0)
+   6165a:	5af0      	addu      	r7, r2, r4
+   6165c:	b822      	st.w      	r1, (sp, 0x8)
+   6165e:	b841      	st.w      	r2, (sp, 0x4)
+   61660:	e3ffff98 	bsr      	0x61590	// 61590 <unicode_to_uint8>
+   61664:	40a4      	lsli      	r5, r0, 4
+   61666:	7554      	zextb      	r5, r5
+   61668:	a7a0      	st.b      	r5, (r7, 0)
+   6166a:	2c00      	subi      	r4, 1
+   6166c:	8e01      	ld.h      	r0, (r6, 0x2)
+   6166e:	7510      	zextb      	r4, r4
+   61670:	e3ffff90 	bsr      	0x61590	// 61590 <unicode_to_uint8>
+   61674:	9820      	ld.w      	r1, (sp, 0)
+   61676:	5950      	addu      	r2, r1, r4
+   61678:	74c8      	zextb      	r3, r2
+   6167a:	6d40      	or      	r5, r0
+   6167c:	3b40      	cmpnei      	r3, 0
+   6167e:	a7a0      	st.b      	r5, (r7, 0)
+   61680:	0fe9      	bf      	0x61652	// 61652 <unicode_to_uint8_bytes+0x16>
+   61682:	2603      	addi      	r6, 4
+   61684:	9822      	ld.w      	r1, (sp, 0x8)
+   61686:	9841      	ld.w      	r2, (sp, 0x4)
+   61688:	07e3      	br      	0x6164e	// 6164e <unicode_to_uint8_bytes+0x12>
+
+0006168a <act_test_parse_test_arg>:
+   6168a:	14d4      	push      	r4-r7, r15
+   6168c:	1421      	subi      	sp, sp, 4
+   6168e:	6d03      	mov      	r4, r0
+   61690:	b860      	st.w      	r3, (sp, 0)
+   61692:	6d87      	mov      	r6, r1
+   61694:	6dcb      	mov      	r7, r2
+   61696:	e00000ef 	bsr      	0x61874	// 61874 <att_get_test_mode>
+   6169a:	9860      	ld.w      	r3, (sp, 0)
+   6169c:	3840      	cmpnei      	r0, 0
+   6169e:	0806      	bt      	0x616aa	// 616aa <act_test_parse_test_arg+0x20>
+   616a0:	323d      	movi      	r2, 61
+   616a2:	8c20      	ld.h      	r1, (r4, 0)
+   616a4:	2401      	addi      	r4, 2
+   616a6:	6486      	cmpne      	r1, r2
+   616a8:	0bfd      	bt      	0x616a2	// 616a2 <act_test_parse_test_arg+0x18>
+   616aa:	3000      	movi      	r0, 0
+   616ac:	322c      	movi      	r2, 44
+   616ae:	6582      	cmpne      	r0, r6
+   616b0:	0804      	bt      	0x616b8	// 616b8 <act_test_parse_test_arg+0x2e>
+   616b2:	3000      	movi      	r0, 0
+   616b4:	1401      	addi      	sp, sp, 4
+   616b6:	1494      	pop      	r4-r7, r15
+   616b8:	b780      	st.w      	r4, (r7, 0)
+   616ba:	8c20      	ld.h      	r1, (r4, 0)
+   616bc:	5ca6      	addi      	r5, r4, 2
+   616be:	6486      	cmpne      	r1, r2
+   616c0:	0806      	bt      	0x616cc	// 616cc <act_test_parse_test_arg+0x42>
+   616c2:	b380      	st.w      	r4, (r3, 0)
+   616c4:	2000      	addi      	r0, 1
+   616c6:	6d17      	mov      	r4, r5
+   616c8:	7400      	zextb      	r0, r0
+   616ca:	07f2      	br      	0x616ae	// 616ae <act_test_parse_test_arg+0x24>
+   616cc:	394d      	cmpnei      	r1, 13
+   616ce:	0ffa      	bf      	0x616c2	// 616c2 <act_test_parse_test_arg+0x38>
+   616d0:	3940      	cmpnei      	r1, 0
+   616d2:	0ff8      	bf      	0x616c2	// 616c2 <act_test_parse_test_arg+0x38>
+   616d4:	6d17      	mov      	r4, r5
+   616d6:	07f2      	br      	0x616ba	// 616ba <act_test_parse_test_arg+0x30>
+
+000616d8 <byte_to_unicode>:
+   616d8:	3809      	cmphsi      	r0, 10
+   616da:	0806      	bt      	0x616e6	// 616e6 <byte_to_unicode+0xe>
+   616dc:	202f      	addi      	r0, 48
+   616de:	7400      	zextb      	r0, r0
+   616e0:	a900      	st.h      	r0, (r1, 0)
+   616e2:	3001      	movi      	r0, 1
+   616e4:	783c      	rts
+   616e6:	e4601009 	subi      	r3, r0, 10
+   616ea:	748c      	zextb      	r2, r3
+   616ec:	3a05      	cmphsi      	r2, 6
+   616ee:	0803      	bt      	0x616f4	// 616f4 <byte_to_unicode+0x1c>
+   616f0:	2036      	addi      	r0, 55
+   616f2:	07f6      	br      	0x616de	// 616de <byte_to_unicode+0x6>
+   616f4:	3000      	movi      	r0, 0
+   616f6:	07f5      	br      	0x616e0	// 616e0 <byte_to_unicode+0x8>
+
+000616f8 <two_bytes_to_unicode>:
+   616f8:	14d3      	push      	r4-r6, r15
+   616fa:	6d07      	mov      	r4, r1
+   616fc:	6c4b      	mov      	r1, r2
+   616fe:	6d8b      	mov      	r6, r2
+   61700:	6d43      	mov      	r5, r0
+   61702:	e00000bf 	bsr      	0x61880	// 61880 <__udiv32>
+   61706:	7400      	zextb      	r0, r0
+   61708:	6c53      	mov      	r1, r4
+   6170a:	2401      	addi      	r4, 2
+   6170c:	e3ffffe6 	bsr      	0x616d8	// 616d8 <byte_to_unicode>
+   61710:	6c5b      	mov      	r1, r6
+   61712:	6c17      	mov      	r0, r5
+   61714:	e00000dc 	bsr      	0x618cc	// 618cc <__umodsi3>
+   61718:	7400      	zextb      	r0, r0
+   6171a:	6c53      	mov      	r1, r4
+   6171c:	e3ffffde 	bsr      	0x616d8	// 616d8 <byte_to_unicode>
+   61720:	3002      	movi      	r0, 2
+   61722:	1493      	pop      	r4-r6, r15
+
+00061724 <bytes_to_unicode>:
+   61724:	14d4      	push      	r4-r7, r15
+   61726:	1421      	subi      	sp, sp, 4
+   61728:	6dcb      	mov      	r7, r2
+   6172a:	98c6      	ld.w      	r6, (sp, 0x18)
+   6172c:	3500      	movi      	r5, 0
+   6172e:	5884      	addu      	r4, r0, r1
+   61730:	65d4      	cmphs      	r5, r7
+   61732:	0c03      	bf      	0x61738	// 61738 <bytes_to_unicode+0x14>
+   61734:	1401      	addi      	sp, sp, 4
+   61736:	1494      	pop      	r4-r7, r15
+   61738:	6c4f      	mov      	r1, r3
+   6173a:	8400      	ld.b      	r0, (r4, 0)
+   6173c:	3210      	movi      	r2, 16
+   6173e:	b860      	st.w      	r3, (sp, 0)
+   61740:	e3ffffdc 	bsr      	0x616f8	// 616f8 <two_bytes_to_unicode>
+   61744:	4041      	lsli      	r2, r0, 1
+   61746:	8e20      	ld.h      	r1, (r6, 0)
+   61748:	6004      	addu      	r0, r1
+   6174a:	9860      	ld.w      	r3, (sp, 0)
+   6174c:	ae00      	st.h      	r0, (r6, 0)
+   6174e:	60c8      	addu      	r3, r2
+   61750:	2500      	addi      	r5, 1
+   61752:	2c00      	subi      	r4, 1
+   61754:	07ee      	br      	0x61730	// 61730 <bytes_to_unicode+0xc>
+	...
+
+00061758 <att_write_data>:
+   61758:	14d0      	push      	r15
+   6175a:	1064      	lrw      	r3, 0x61a54	// 61768 <att_write_data+0x10>
+   6175c:	9360      	ld.w      	r3, (r3, 0)
+   6175e:	9368      	ld.w      	r3, (r3, 0x20)
+   61760:	9361      	ld.w      	r3, (r3, 0x4)
+   61762:	7bcd      	jsr      	r3
+   61764:	1490      	pop      	r15
+   61766:	0000      	bkpt
+   61768:	00061a54 	.long	0x00061a54
+
+0006176c <att_read_data>:
+   6176c:	14d0      	push      	r15
+   6176e:	1064      	lrw      	r3, 0x61a54	// 6177c <att_read_data+0x10>
+   61770:	9360      	ld.w      	r3, (r3, 0)
+   61772:	9368      	ld.w      	r3, (r3, 0x20)
+   61774:	9362      	ld.w      	r3, (r3, 0x8)
+   61776:	7bcd      	jsr      	r3
+   61778:	1490      	pop      	r15
+   6177a:	0000      	bkpt
+   6177c:	00061a54 	.long	0x00061a54
+
+00061780 <act_test_report_result>:
+   61780:	14d3      	push      	r4-r6, r15
+   61782:	1422      	subi      	sp, sp, 8
+   61784:	3305      	movi      	r3, 5
+   61786:	6d03      	mov      	r4, r0
+   61788:	6d87      	mov      	r6, r1
+   6178a:	a069      	st.b      	r3, (r0, 0x9)
+   6178c:	ea050406 	movi      	r5, 1030
+   61790:	6c93      	mov      	r2, r4
+   61792:	6c5b      	mov      	r1, r6
+   61794:	6c17      	mov      	r0, r5
+   61796:	e3ffffe1 	bsr      	0x61758	// 61758 <att_write_data>
+   6179a:	3840      	cmpnei      	r0, 0
+   6179c:	0bfa      	bt      	0x61790	// 61790 <act_test_report_result+0x10>
+   6179e:	6cbb      	mov      	r2, sp
+   617a0:	3100      	movi      	r1, 0
+   617a2:	6c17      	mov      	r0, r5
+   617a4:	e3ffffe4 	bsr      	0x6176c	// 6176c <att_read_data>
+   617a8:	3840      	cmpnei      	r0, 0
+   617aa:	0bf3      	bt      	0x61790	// 61790 <act_test_report_result+0x10>
+   617ac:	d82e0001 	ld.b      	r1, (sp, 0x1)
+   617b0:	3944      	cmpnei      	r1, 4
+   617b2:	0bef      	bt      	0x61790	// 61790 <act_test_report_result+0x10>
+   617b4:	d84e0002 	ld.b      	r2, (sp, 0x2)
+   617b8:	33fe      	movi      	r3, 254
+   617ba:	64ca      	cmpne      	r2, r3
+   617bc:	0bea      	bt      	0x61790	// 61790 <act_test_report_result+0x10>
+   617be:	1402      	addi      	sp, sp, 8
+   617c0:	1493      	pop      	r4-r6, r15
+	...
+
+000617c4 <printk>:
+   617c4:	1424      	subi      	sp, sp, 16
+   617c6:	b863      	st.w      	r3, (sp, 0xc)
+   617c8:	b842      	st.w      	r2, (sp, 0x8)
+   617ca:	b821      	st.w      	r1, (sp, 0x4)
+   617cc:	b800      	st.w      	r0, (sp, 0)
+   617ce:	14d0      	push      	r15
+   617d0:	1421      	subi      	sp, sp, 4
+   617d2:	1008      	lrw      	r0, 0x61a54	// 617f0 <printk+0x2c>
+   617d4:	9862      	ld.w      	r3, (sp, 0x8)
+   617d6:	9020      	ld.w      	r1, (r0, 0)
+   617d8:	b860      	st.w      	r3, (sp, 0)
+   617da:	9148      	ld.w      	r2, (r1, 0x20)
+   617dc:	9800      	ld.w      	r0, (sp, 0)
+   617de:	9263      	ld.w      	r3, (r2, 0xc)
+   617e0:	1903      	addi      	r1, sp, 12
+   617e2:	7bcd      	jsr      	r3
+   617e4:	1401      	addi      	sp, sp, 4
+   617e6:	d9ee2000 	ld.w      	r15, (sp, 0)
+   617ea:	1405      	addi      	sp, sp, 20
+   617ec:	783c      	rts
+   617ee:	0000      	bkpt
+   617f0:	00061a54 	.long	0x00061a54
+
+000617f4 <att_write_test_info>:
+   617f4:	14d0      	push      	r15
+   617f6:	3a41      	cmpnei      	r2, 1
+   617f8:	0807      	bt      	0x61806	// 61806 <att_write_test_info+0x12>
+   617fa:	6c87      	mov      	r2, r1
+   617fc:	6c43      	mov      	r1, r0
+   617fe:	1005      	lrw      	r0, 0x61a44	// 61810 <att_write_test_info+0x1c>
+   61800:	e3ffffe2 	bsr      	0x617c4	// 617c4 <printk>
+   61804:	1490      	pop      	r15
+   61806:	6c43      	mov      	r1, r0
+   61808:	1003      	lrw      	r0, 0x6192e	// 61814 <att_write_test_info+0x20>
+   6180a:	e3ffffdd 	bsr      	0x617c4	// 617c4 <printk>
+   6180e:	07fb      	br      	0x61804	// 61804 <att_write_test_info+0x10>
+   61810:	00061a44 	.long	0x00061a44
+   61814:	0006192e 	.long	0x0006192e
+
+00061818 <act_test_report_test_log>:
+   61818:	14d0      	push      	r15
+   6181a:	6c87      	mov      	r2, r1
+   6181c:	3840      	cmpnei      	r0, 0
+   6181e:	080b      	bt      	0x61834	// 61834 <act_test_report_test_log+0x1c>
+   61820:	1026      	lrw      	r1, 0x61a2a	// 61838 <act_test_report_test_log+0x20>
+   61822:	1007      	lrw      	r0, 0x61a44	// 6183c <act_test_report_test_log+0x24>
+   61824:	e3ffffd0 	bsr      	0x617c4	// 617c4 <printk>
+   61828:	1026      	lrw      	r1, 0x61a40	// 61840 <act_test_report_test_log+0x28>
+   6182a:	1007      	lrw      	r0, 0x6192e	// 61844 <act_test_report_test_log+0x2c>
+   6182c:	e3ffffcc 	bsr      	0x617c4	// 617c4 <printk>
+   61830:	3001      	movi      	r0, 1
+   61832:	1490      	pop      	r15
+   61834:	1025      	lrw      	r1, 0x61a36	// 61848 <act_test_report_test_log+0x30>
+   61836:	07f6      	br      	0x61822	// 61822 <act_test_report_test_log+0xa>
+   61838:	00061a2a 	.long	0x00061a2a
+   6183c:	00061a44 	.long	0x00061a44
+   61840:	00061a40 	.long	0x00061a40
+   61844:	0006192e 	.long	0x0006192e
+   61848:	00061a36 	.long	0x00061a36
+
+0006184c <get_nvram_db_data>:
+   6184c:	14d0      	push      	r15
+   6184e:	1064      	lrw      	r3, 0x61a54	// 6185c <get_nvram_db_data+0x10>
+   61850:	9360      	ld.w      	r3, (r3, 0)
+   61852:	9368      	ld.w      	r3, (r3, 0x20)
+   61854:	937a      	ld.w      	r3, (r3, 0x68)
+   61856:	7bcd      	jsr      	r3
+   61858:	1490      	pop      	r15
+   6185a:	0000      	bkpt
+   6185c:	00061a54 	.long	0x00061a54
+
+00061860 <set_nvram_db_data>:
+   61860:	14d0      	push      	r15
+   61862:	1064      	lrw      	r3, 0x61a54	// 61870 <set_nvram_db_data+0x10>
+   61864:	9360      	ld.w      	r3, (r3, 0)
+   61866:	9368      	ld.w      	r3, (r3, 0x20)
+   61868:	937b      	ld.w      	r3, (r3, 0x6c)
+   6186a:	7bcd      	jsr      	r3
+   6186c:	1490      	pop      	r15
+   6186e:	0000      	bkpt
+   61870:	00061a54 	.long	0x00061a54
+
+00061874 <att_get_test_mode>:
+   61874:	1062      	lrw      	r3, 0x61a54	// 6187c <att_get_test_mode+0x8>
+   61876:	9300      	ld.w      	r0, (r3, 0)
+   61878:	8000      	ld.b      	r0, (r0, 0)
+   6187a:	783c      	rts
+   6187c:	00061a54 	.long	0x00061a54
+
+00061880 <__udiv32>:
+   61880:	3940      	cmpnei      	r1, 0
+   61882:	0803      	bt      	0x61888	// 61888 <__udiv32+0x8>
+   61884:	c0002c20 	trap      	3
+   61888:	3840      	cmpnei      	r0, 0
+   6188a:	0802      	bt      	0x6188e	// 6188e <__udiv32+0xe>
+   6188c:	783c      	rts
+   6188e:	14c1      	push      	r4
+   61890:	3201      	movi      	r2, 1
+   61892:	6cc3      	mov      	r3, r0
+   61894:	c4037c44 	ff1      	r4, r3
+   61898:	7090      	lsl      	r2, r4
+   6189a:	7010      	lsl      	r0, r4
+   6189c:	6cc7      	mov      	r3, r1
+   6189e:	c4037c44 	ff1      	r4, r3
+   618a2:	2400      	addi      	r4, 1
+   618a4:	6cc3      	mov      	r3, r0
+   618a6:	70d1      	lsr      	r3, r4
+   618a8:	6d12      	nor      	r4, r4
+   618aa:	2420      	addi      	r4, 33
+   618ac:	7090      	lsl      	r2, r4
+   618ae:	7010      	lsl      	r0, r4
+   618b0:	3a40      	cmpnei      	r2, 0
+   618b2:	0c09      	bf      	0x618c4	// 618c4 <__udiv32+0x44>
+   618b4:	c4004c20 	lslc      	r0, r0, 1
+   618b8:	60cd      	addc      	r3, r3
+   618ba:	644c      	cmphs      	r3, r1
+   618bc:	0c02      	bf      	0x618c0	// 618c0 <__udiv32+0x40>
+   618be:	60c6      	subu      	r3, r1
+   618c0:	6089      	addc      	r2, r2
+   618c2:	0ff9      	bf      	0x618b4	// 618b4 <__udiv32+0x34>
+   618c4:	6c0b      	mov      	r0, r2
+   618c6:	6c4f      	mov      	r1, r3
+   618c8:	1481      	pop      	r4
+	...
+
+000618cc <__umodsi3>:
+   618cc:	3940      	cmpnei      	r1, 0
+   618ce:	0803      	bt      	0x618d4	// 618d4 <__umodsi3+0x8>
+   618d0:	c0002c20 	trap      	3
+   618d4:	3840      	cmpnei      	r0, 0
+   618d6:	0802      	bt      	0x618da	// 618da <__umodsi3+0xe>
+   618d8:	783c      	rts
+   618da:	6c83      	mov      	r2, r0
+   618dc:	c4027c43 	ff1      	r3, r2
+   618e0:	3201      	movi      	r2, 1
+   618e2:	708c      	lsl      	r2, r3
+   618e4:	700c      	lsl      	r0, r3
+   618e6:	3300      	movi      	r3, 0
+   618e8:	c4004c20 	lslc      	r0, r0, 1
+   618ec:	60cd      	addc      	r3, r3
+   618ee:	644c      	cmphs      	r3, r1
+   618f0:	0c02      	bf      	0x618f4	// 618f4 <__umodsi3+0x28>
+   618f2:	60c6      	subu      	r3, r1
+   618f4:	6089      	addc      	r2, r2
+   618f6:	0ff9      	bf      	0x618e8	// 618e8 <__umodsi3+0x1c>
+   618f8:	6c0f      	mov      	r0, r3
+   618fa:	783c      	rts
+   618fc:	7462      	sextb      	r1, r8
+   618fe:	6120      	addu      	r4, r8
+   61900:	6464      	cmphs      	r9, r1
+   61902:	2072      	addi      	r0, 115
+   61904:	7277      	rotl      	r9, r13
+   61906:	7469      	zexth      	r1, r10
+   61908:	2065      	addi      	r0, 102
+   6190a:	6166      	subu      	r5, r9
+   6190c:	6c69      	xor      	r1, r10
+   6190e:	000a      	lrw      	r0, [pc, 980]	// from address pool at 0x61ce0
+   61910:	6c62      	nor      	r1, r8
+   61912:	2065      	addi      	r0, 102
+   61914:	616e      	subu      	r5, r11
+   61916:	656d      	cmplt      	r11, r5
+   61918:	7720      	zextb      	r12, r8
+   6191a:	6972      	tst      	r12, r5
+   6191c:	6574      	cmphs      	r13, r5
+   6191e:	6620      	cmphs      	r8, r8
+   61920:	6961      	andn      	r5, r8
+   61922:	0a6c      	bt      	0x615fa	// 615fa <unicode_to_utf8_str+0x3a>
+   61924:	6200      	addu      	r8, r0
+   61926:	2074      	addi      	r0, 117
+   61928:	616e      	subu      	r5, r11
+   6192a:	656d      	cmplt      	r11, r5
+   6192c:	203a      	addi      	r0, 59
+   6192e:	7325      	lsr      	r12, r9
+   61930:	000a      	lrw      	r0, [pc, 980]	// from address pool at 0x61d04
+   61932:	7462      	sextb      	r1, r8
+   61934:	6e20      	or      	r8, r8
+   61936:	6d61      	xor      	r5, r8
+   61938:	2065      	addi      	r0, 102
+   6193a:	7277      	rotl      	r9, r13
+   6193c:	7469      	zexth      	r1, r10
+   6193e:	2065      	addi      	r0, 102
+   61940:	6166      	subu      	r5, r9
+   61942:	6c69      	xor      	r1, r10
+   61944:	000a      	lrw      	r0, [pc, 980]	// from address pool at 0x61d18
+   61946:	6c62      	nor      	r1, r8
+   61948:	2065      	addi      	r0, 102
+   6194a:	616e      	subu      	r5, r11
+   6194c:	656d      	cmplt      	r11, r5
+   6194e:	7220      	lsl      	r8, r8
+   61950:	6165      	addc      	r5, r9
+   61952:	2064      	addi      	r0, 101
+   61954:	6166      	subu      	r5, r9
+   61956:	6c69      	xor      	r1, r10
+   61958:	000a      	lrw      	r0, [pc, 980]	// from address pool at 0x61d2c
+   6195a:	6f6d      	xor      	r13, r11
+   6195c:	6964      	and      	r5, r9
+   6195e:	7966      	revb      	r5, r9
+   61960:	6220      	addu      	r8, r8
+   61962:	656c      	cmphs      	r11, r5
+   61964:	6e20      	or      	r8, r8
+   61966:	6d61      	xor      	r5, r8
+   61968:	2065      	addi      	r0, 102
+   6196a:	6b6f      	.long: 0x00006b6f
+   6196c:	6d00      	or      	r4, r0
+   6196e:	646f      	.long: 0x0000646f
+   61970:	6669      	cmplt      	r10, r9
+   61972:	2079      	addi      	r0, 122
+   61974:	6c62      	nor      	r1, r8
+   61976:	2065      	addi      	r0, 102
+   61978:	616e      	subu      	r5, r11
+   6197a:	656d      	cmplt      	r11, r5
+   6197c:	6620      	cmphs      	r8, r8
+   6197e:	6961      	andn      	r5, r8
+   61980:	656c      	cmphs      	r11, r5
+   61982:	0064      	lrw      	r3, [pc, 1004]	// from address pool at 0x61d6c
+   61984:	7462      	sextb      	r1, r8
+   61986:	6120      	addu      	r4, r8
+   61988:	6464      	cmphs      	r9, r1
+   6198a:	2072      	addi      	r0, 115
+   6198c:	6572      	cmpne      	r12, r5
+   6198e:	6461      	cmplt      	r8, r1
+   61990:	6620      	cmphs      	r8, r8
+   61992:	6961      	andn      	r5, r8
+   61994:	0a6c      	bt      	0x6166c	// 6166c <unicode_to_uint8_bytes+0x30>
+   61996:	6200      	addu      	r8, r0
+   61998:	7479      	zexth      	r1, sp
+   6199a:	2065      	addi      	r0, 102
+   6199c:	3a35      	cmplti      	r2, 22
+   6199e:	6200      	addu      	r8, r0
+   619a0:	7479      	zexth      	r1, sp
+   619a2:	2065      	addi      	r0, 102
+   619a4:	3a34      	cmplti      	r2, 21
+   619a6:	6200      	addu      	r8, r0
+   619a8:	7479      	zexth      	r1, sp
+   619aa:	2065      	addi      	r0, 102
+   619ac:	3a33      	cmplti      	r2, 20
+   619ae:	6200      	addu      	r8, r0
+   619b0:	7479      	zexth      	r1, sp
+   619b2:	2065      	addi      	r0, 102
+   619b4:	3a32      	cmplti      	r2, 19
+   619b6:	6200      	addu      	r8, r0
+   619b8:	7479      	zexth      	r1, sp
+   619ba:	2065      	addi      	r0, 102
+   619bc:	3a31      	cmplti      	r2, 18
+   619be:	6200      	addu      	r8, r0
+   619c0:	7479      	zexth      	r1, sp
+   619c2:	2065      	addi      	r0, 102
+   619c4:	3a30      	cmplti      	r2, 17
+   619c6:	6d00      	or      	r4, r0
+   619c8:	646f      	.long: 0x0000646f
+   619ca:	6669      	cmplt      	r10, r9
+   619cc:	2079      	addi      	r0, 122
+   619ce:	7462      	sextb      	r1, r8
+   619d0:	6120      	addu      	r4, r8
+   619d2:	6464      	cmphs      	r9, r1
+   619d4:	2072      	addi      	r0, 115
+   619d6:	6b6f      	.long: 0x00006b6f
+   619d8:	6d00      	or      	r4, r0
+   619da:	646f      	.long: 0x0000646f
+   619dc:	6669      	cmplt      	r10, r9
+   619de:	2079      	addi      	r0, 122
+   619e0:	7462      	sextb      	r1, r8
+   619e2:	6120      	addu      	r4, r8
+   619e4:	6464      	cmphs      	r9, r1
+   619e6:	2072      	addi      	r0, 115
+   619e8:	6166      	subu      	r5, r9
+   619ea:	6c69      	xor      	r1, r10
+   619ec:	6465      	cmplt      	r9, r1
+   619ee:	6200      	addu      	r8, r0
+   619f0:	2074      	addi      	r0, 117
+   619f2:	616e      	subu      	r5, r11
+   619f4:	656d      	cmplt      	r11, r5
+   619f6:	7220      	lsl      	r8, r8
+   619f8:	6165      	addc      	r5, r9
+   619fa:	2064      	addi      	r0, 101
+   619fc:	6166      	subu      	r5, r9
+   619fe:	6c69      	xor      	r1, r10
+   61a00:	000a      	lrw      	r0, [pc, 980]	// from address pool at 0x61dd4
+   61a02:	6f6d      	xor      	r13, r11
+   61a04:	6964      	and      	r5, r9
+   61a06:	7966      	revb      	r5, r9
+   61a08:	6220      	addu      	r8, r8
+   61a0a:	2074      	addi      	r0, 117
+   61a0c:	616e      	subu      	r5, r11
+   61a0e:	656d      	cmplt      	r11, r5
+   61a10:	6f20      	or      	r12, r8
+   61a12:	006b      	lrw      	r3, [pc, 976]	// from address pool at 0x61de0
+   61a14:	6f6d      	xor      	r13, r11
+   61a16:	6964      	and      	r5, r9
+   61a18:	7966      	revb      	r5, r9
+   61a1a:	6220      	addu      	r8, r8
+   61a1c:	2074      	addi      	r0, 117
+   61a1e:	616e      	subu      	r5, r11
+   61a20:	656d      	cmplt      	r11, r5
+   61a22:	6620      	cmphs      	r8, r8
+   61a24:	6961      	andn      	r5, r8
+   61a26:	656c      	cmphs      	r11, r5
+   61a28:	0064      	lrw      	r3, [pc, 1004]	// from address pool at 0x61e14
+   61a2a:	6574      	cmphs      	r13, r5
+   61a2c:	7473      	sexth      	r1, r12
+   61a2e:	6620      	cmphs      	r8, r8
+   61a30:	6961      	andn      	r5, r8
+   61a32:	3a6c      	.long: 0x00003a6c
+   61a34:	0020      	lrw      	r1, [pc, 1020]	// from address pool at 0x61e30
+   61a36:	6574      	cmphs      	r13, r5
+   61a38:	7473      	sexth      	r1, r12
+   61a3a:	6f20      	or      	r12, r8
+   61a3c:	3a6b      	.long: 0x00003a6b
+   61a3e:	0020      	lrw      	r1, [pc, 1020]	// from address pool at 0x61e38
+   61a40:	2020      	addi      	r0, 33
+   61a42:	0020      	lrw      	r1, [pc, 1020]	// from address pool at 0x61e3c
+   61a44:	7325      	lsr      	r12, r9
+   61a46:	2520      	addi      	r5, 33
+   61a48:	0a75      	bt      	0x61732	// 61732 <bytes_to_unicode+0xe>
+   61a4a:	0000      	bkpt
+   61a4c:	0000      	bkpt
+	...

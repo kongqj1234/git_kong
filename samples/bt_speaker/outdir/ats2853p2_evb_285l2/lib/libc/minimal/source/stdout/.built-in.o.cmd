@@ -1,0 +1,1 @@
+cmd_lib/libc/minimal/source/stdout/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o lib/libc/minimal/source/stdout/built-in.o lib/libc/minimal/source/stdout/fprintf.o lib/libc/minimal/source/stdout/stdout_console.o 

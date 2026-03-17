@@ -1,0 +1,1 @@
+cmd_ext/actions/porting/hal/display/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/porting/hal/display/built-in.o ext/actions/porting/hal/display/framebuffer.o ext/actions/porting/hal/display/display.o 

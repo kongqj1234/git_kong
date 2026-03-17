@@ -1,0 +1,1 @@
+cmd_ext/actions/base/property/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/base/property/built-in.o ext/actions/base/property/property_manager.o ext/actions/base/property/property_cache.o 

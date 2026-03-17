@@ -1,0 +1,1 @@
+cmd_subsys/shell/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o subsys/shell/built-in.o subsys/shell/shell_service.o subsys/shell/shell.o subsys/shell/modules/built-in.o 

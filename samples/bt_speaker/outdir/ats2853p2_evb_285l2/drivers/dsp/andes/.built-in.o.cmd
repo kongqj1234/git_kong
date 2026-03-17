@@ -1,0 +1,1 @@
+cmd_drivers/dsp/andes/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o drivers/dsp/andes/built-in.o drivers/dsp/andes/dsp_dev.o drivers/dsp/andes/dsp_image.o drivers/dsp/andes/dsp_loader.o drivers/dsp/andes/dsp_mailbox.o 

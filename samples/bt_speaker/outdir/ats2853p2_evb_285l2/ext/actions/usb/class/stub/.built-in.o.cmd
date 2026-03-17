@@ -1,0 +1,1 @@
+cmd_ext/actions/usb/class/stub/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/usb/class/stub/built-in.o ext/actions/usb/class/stub/usb_stub_dev.o 

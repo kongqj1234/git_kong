@@ -1,0 +1,1 @@
+cmd_ext/actions/porting/os_wrapper/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/porting/os_wrapper/built-in.o ext/actions/porting/os_wrapper/os_wrapper.o ext/actions/porting/os_wrapper/user_work_q.o 

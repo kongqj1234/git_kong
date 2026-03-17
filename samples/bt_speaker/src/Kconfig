@@ -1,0 +1,127 @@
+# Kconfig - ACTIONS primitive options for sdk version 2.0
+#
+# Copyright (c) 2023 Actions Semiconductor Co., Ltd
+# SPDX-License-Identifier: Apache-2.0
+#
+
+menu "bt_speaker App"
+
+config APP_PRIORITY
+	int
+	prompt "App Thread Priority"
+	default 10
+	help
+	This option set app thread priority
+
+config APP_STACKSIZE
+	int
+	prompt "App Thread Stack Size"
+	default 2048
+	help
+	This option set stack size for app thread
+
+config BT_MUSIC_APP
+	bool
+	prompt "BT MUSIC App Support"
+	default n
+
+config AURACAST
+	bool
+	prompt "Auracast Support"
+	default n
+
+config BMS_UAC_APP
+	bool
+	prompt "USOUND BMS App Support"
+	default n
+
+config AUDIO_INPUT_BMS_APP
+	bool
+	prompt "AUDIO INPUT BMS App Support"
+	default n
+
+config BT_DISABLE_PAIR_MODE
+	bool
+	prompt "disable pair mode"
+	default n
+
+config DSP_COMPUTE_COMPLEXITY
+	int
+	prompt "DSP compute complexity"
+	default 2
+	help
+	  Set the compute compexity level of DSP, the bigger the higer complexity.
+	  0 - Empty(thirdpart DSP), 1-low, 2-normal, 3-high
+
+config AUARCAST_FILTER_POLICY_H
+	bool
+	prompt "auarcast filter policy H"
+	default n
+
+config BT_LE_AUDIO
+	bool
+	prompt "enable leaudio"
+	default n
+
+config BT_LE_AUDIO_CALL
+	bool
+	prompt "enable leaudio call"
+	default n
+
+config EXTERNAL_DSP_DELAY
+	int
+	prompt "external DSP delay"
+	default 0
+	help
+
+config TWS
+	bool
+	prompt "TWS Support"
+	default n
+
+config APP_TWS
+	bool
+	prompt "app TWS Support"
+	default n
+
+config APP_TWS_SNOOP
+	bool
+	depends on APP_TWS
+	depends on TWS
+	prompt "app TWS snoop Support"
+	default n
+
+config SRRC_TEST
+	bool
+	prompt "enable srrc test"
+	default n
+
+config SRRC_TEST_BMR
+	bool
+	depends on SRRC_TEST
+	prompt "enable srrc test bmr app"
+	default n
+
+config AUDIO_OUTPUT_SAMPLE_RATE
+	int
+	prompt "audio output sample rate (kps)"
+	default 48
+
+menu "App Configuration"
+source "samples/bt_speaker/src/main/Kconfig"
+source "samples/bt_speaker/src/tool/Kconfig"
+source "samples/bt_speaker/src/ota/Kconfig"
+source "samples/bt_speaker/src/usound/Kconfig"
+source "samples/bt_speaker/src/demo/Kconfig"
+source "samples/bt_speaker/src/audio_input/Kconfig"
+source "samples/bt_speaker/src/charger/Kconfig"
+source "samples/bt_speaker/src/selfapp/Kconfig"
+source "samples/bt_speaker/src/data_analy/Kconfig"
+source "samples/bt_speaker/src/lcmusic/Kconfig"
+source "samples/bt_speaker/src/lemusic/Kconfig"
+#source "samples/bt_speaker/src/local_player/Kconfig"
+endmenu
+
+endmenu
+
+

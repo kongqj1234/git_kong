@@ -1,0 +1,1 @@
+cmd_subsys/disk/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o subsys/disk/built-in.o subsys/disk/disk_access_usb.o subsys/disk/disk_access_sd.o 

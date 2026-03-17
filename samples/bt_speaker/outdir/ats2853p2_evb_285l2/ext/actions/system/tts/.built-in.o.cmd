@@ -1,0 +1,1 @@
+cmd_ext/actions/system/tts/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/system/tts/built-in.o ext/actions/system/tts/tts_manager.o ext/actions/system/tts/tts_manager_merge_mode.o 

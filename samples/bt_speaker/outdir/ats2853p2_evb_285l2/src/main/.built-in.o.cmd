@@ -1,0 +1,1 @@
+cmd_src/main/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/main/built-in.o src/main/main_app.o src/main/main_view.o src/main/main_event.o src/main/main_event_key.o 

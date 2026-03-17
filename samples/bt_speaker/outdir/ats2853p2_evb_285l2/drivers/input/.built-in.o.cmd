@@ -1,0 +1,1 @@
+cmd_drivers/input/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o drivers/input/built-in.o drivers/input/adckey_acts.o drivers/input/onoff_key_acts.o 

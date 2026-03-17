@@ -1,0 +1,1 @@
+cmd_ext/actions/system/input/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o ext/actions/system/input/built-in.o ext/actions/system/input/input_manager.o 

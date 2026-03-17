@@ -1,0 +1,1 @@
+cmd_boards/csky/ats2853p2_evb/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o boards/csky/ats2853p2_evb/built-in.o boards/csky/ats2853p2_evb/board.o 

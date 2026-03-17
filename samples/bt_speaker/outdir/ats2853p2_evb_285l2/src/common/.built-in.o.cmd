@@ -1,0 +1,1 @@
+cmd_src/common/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/common/built-in.o src/common/system_app_launcher.o src/common/broadcast.o src/common/run_mode.o src/common/app_tws.o 

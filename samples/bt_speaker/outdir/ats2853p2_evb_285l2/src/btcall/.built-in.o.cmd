@@ -1,0 +1,1 @@
+cmd_src/btcall/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o src/btcall/built-in.o src/btcall/btcall_main.o src/btcall/btcall_event.o src/btcall/btcall_view.o src/btcall/btcall_media.o src/btcall/btcall_ring.o 

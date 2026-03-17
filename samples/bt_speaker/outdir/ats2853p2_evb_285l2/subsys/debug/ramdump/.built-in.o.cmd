@@ -1,0 +1,1 @@
+cmd_subsys/debug/ramdump/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o subsys/debug/ramdump/built-in.o subsys/debug/ramdump/ramdump_core.o subsys/debug/ramdump/ramdump_mem.o subsys/debug/ramdump/fastlz/fastlz.o 

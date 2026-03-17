@@ -1,0 +1,1345 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+                              ./../ap_autotest_mptest.o (memset)
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+                              ./../ap_autotest_mptest_sub.o (unicode_to_int)
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+                              ./../ap_autotest_mptest.o (print_log)
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                              ./../ap_autotest_mptest_sub.o (int32_to_unicode)
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                              ./../ap_autotest_mptest_task.o (mp_get_hosc_cap)
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                              /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o) (RMU_reset_baseband)
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+                              /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o) (RF_TxIF_Setting)
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+                              /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o) (txwaveformout_sel)
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+                              /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o) (ATTMP_bb_write_rf_reg)
+/home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                              /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o) (ATTMP_rf_get_rx_freq_rom)
+/opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_divsi3.o)
+                              ./../ap_autotest_mptest.o (__divsi3)
+/opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_udivsi3.o)
+                              ./../ap_autotest_mptest_sub.o (__udivsi3)
+/opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_modsi3.o)
+                              /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o) (__modsi3)
+/opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_umodsi3.o)
+                              /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o) (__umodsi3)
+/opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_csky_case_uqi.o)
+                              /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o) (___gnu_csky_case_uqi)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 ./../ap_autotest_mptest.o
+ .data          0x0000000000000000        0x0 ./../ap_autotest_mptest.o
+ .bss           0x0000000000000000        0x0 ./../ap_autotest_mptest.o
+ .text.unlikely.att_bttool_tx_begin
+                0x0000000000000000        0x0 ./../ap_autotest_mptest.o
+ .text.unlikely.att_bttool_tx_stop
+                0x0000000000000000        0x0 ./../ap_autotest_mptest.o
+ .text.unlikely.att_cfo_result_calc
+                0x0000000000000000        0x0 ./../ap_autotest_mptest.o
+ .text.unlikely.att_ber_calc_result
+                0x0000000000000000        0x0 ./../ap_autotest_mptest.o
+ .text.unlikely.att_mp_cfo_test
+                0x0000000000000000        0x0 ./../ap_autotest_mptest.o
+ .comment       0x0000000000000000       0x3b ./../ap_autotest_mptest.o
+ .text          0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .data          0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .bss           0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_manager_param_init
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_manager_packet_init
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_manager_callback
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_bt_control_handle
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_manager_cbk_reg
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.mp_manager_cbk_reg
+                0x0000000000000000        0xc ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_task_tx_start
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.mp_task_tx_start
+                0x0000000000000000       0x4c ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_task_rx_start
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_task_rx_stop
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_task_stop_sync
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_task_tx_stop
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.mp_task_tx_stop
+                0x0000000000000000        0x8 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_init_sync
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .text.unlikely.mp_exit
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_task.o
+ .comment       0x0000000000000000       0x3b ./../ap_autotest_mptest_task.o
+ .text          0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .data          0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .bss           0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.mp_cfo_cbk
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.act_test_report_mptest_result
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.read_trim_cap_efuse
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.att_write_trim_cap
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.calc_c
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.ber_test_cbk
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.ber_test_channel
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.mp_cfo_test
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.att_mp_test
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.att_mp_read_test
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.act_test_read_mptest_arg
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .text.unlikely.act_test_read_mptest_read_arg
+                0x0000000000000000        0x0 ./../ap_autotest_mptest_sub.o
+ .comment       0x0000000000000000       0x3b ./../ap_autotest_mptest_sub.o
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text.unlikely.k_busy_wait
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text.unlikely.memset
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text.unlikely.memcpy
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text.unlikely.memcmp
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text.memcmp   0x0000000000000000        0xe /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text.unlikely.strlen
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text.strlen   0x0000000000000000        0xe /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text.unlikely.strncmp
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text.strncmp  0x0000000000000000        0xe /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unlikely.unicode_to_uint8
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unlikely.unicode_to_int
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unlikely.unicode_to_utf8_str
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unicode_to_utf8_str
+                0x0000000000000000       0x7c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unlikely.unicode_to_uint8_bytes
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unicode_to_uint8_bytes
+                0x0000000000000000       0x4e /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unlikely.act_test_read_test_id
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.act_test_read_test_id
+                0x0000000000000000       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unlikely.act_test_parse_test_arg
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unlikely.act_test_read_lradc_test_arg
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.act_test_read_lradc_test_arg
+                0x0000000000000000      0x11a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unlikely.act_test_read_test_info
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.act_test_read_test_info
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .text.unlikely.print_log
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely._irq_priority_set
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text._irq_priority_set
+                0x0000000000000000       0x3c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely._arch_irq_enable
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text._arch_irq_enable
+                0x0000000000000000       0x2c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely._arch_irq_disable
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.byte_to_unicode
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.two_bytes_to_unicode
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.two_bytes_to_unicode
+                0x0000000000000000       0x2c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.bytes_to_unicode
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.bytes_to_unicode
+                0x0000000000000000       0x32 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.uint32_to_unicode
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.uint32_to_unicode
+                0x0000000000000000       0x56 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.int32_to_unicode
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.att_write_data
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.att_read_data
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.act_test_report_result
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.act_test_change_test_timeout
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.act_test_change_test_timeout
+                0x0000000000000000       0x40 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.printk
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.att_write_test_info
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.att_write_test_info
+                0x0000000000000000       0x24 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.act_test_report_test_log
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.act_test_report_test_log
+                0x0000000000000000       0x34 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.k_uptime_get_32
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.k_sem_init
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.k_sem_give
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.k_sem_take
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.z_malloc
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.free
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.k_sleep
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.att_cmd_send
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.k_thread_create
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_aout_channel_open
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_aout_channel_open
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_aout_channel_close
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_aout_channel_close
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_aout_channel_write_data
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_aout_channel_write_data
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_aout_channel_start
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_aout_channel_start
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_aout_channel_stop
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_aout_channel_stop
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_ain_channel_open
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_ain_channel_open
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_ain_channel_close
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_ain_channel_close
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_ain_channel_read_data
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_ain_channel_read_data
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_ain_channel_start
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_ain_channel_start
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.hal_ain_channel_stop
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.hal_ain_channel_stop
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.bt_manager_get_rdm_state
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.bt_manager_get_rdm_state
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.bt_manager_install_stack
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.bt_manager_install_stack
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.bt_manager_uninstall_stack
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.bt_manager_uninstall_stack
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.bt_manager_check_accept_call
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.bt_manager_check_accept_call
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.get_nvram_db_data
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.get_nvram_db_data
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.set_nvram_db_data
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.set_nvram_db_data
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.freq_compensation_read
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.freq_compensation_write
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.enter_BQB_mode
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.enter_BQB_mode
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.get_BQB_info
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.get_BQB_info
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.sys_pm_reboot
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.sys_pm_reboot
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.att_flash_erase
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.att_flash_erase
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.board_audio_device_mapping
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.board_audio_device_mapping
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.read_atf_sub_file
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.read_atf_sub_file
+                0x0000000000000000       0x44 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.att_get_test_mode
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.unlikely.print_buffer
+                0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text.print_buffer
+                0x0000000000000000       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .rodata.act_test_report_test_log.str1.1
+                0x0000000000000000       0x1a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .rodata.att_write_test_info.str1.1
+                0x0000000000000000        0xb /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .rodata.read_atf_sub_file.str1.1
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.mp_btdrv_irq_handler
+                0x0000000000000000       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.delay1us
+                0x0000000000000000        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.delay_us
+                0x0000000000000000        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.mp_sys_request_irq
+                0x0000000000000000       0x24 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.compare_data
+                0x0000000000000000       0x62 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.compare_bit_data
+                0x0000000000000000       0x3a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.mp_set_whiten_mode
+                0x0000000000000000       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.mp_controller_request_irq
+                0x0000000000000000        0xc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.mp_get_diff_time
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.prbs_data_recover
+                0x0000000000000000       0x76 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.set_rf_idle
+                0x0000000000000000       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.AGC_get_Packet_FreqOffset
+                0x0000000000000000       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.set_PTA_GIO_HIGH_EXTENSION
+                0x0000000000000000       0x50 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text.InitAll  0x0000000000000000       0xa0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .intList       0x0000000000000000       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.enable_baseband_low_clk
+                0x0000000000000000       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.SER_WRITE
+                0x0000000000000000       0x3c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.SER_READ
+                0x0000000000000000       0x34 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_MODEM_RXEN_COMB
+                0x0000000000000000       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_MODEM_TXEN_COMB
+                0x0000000000000000       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_GIO_HIGH_EXTENSION
+                0x0000000000000000       0x40 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_voice_format
+                0x0000000000000000       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.enter_sleep_mode
+                0x0000000000000000       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.exit_sleep_mode
+                0x0000000000000000       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.check_sleep_status
+                0x0000000000000000       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_esco_lt_addr
+                0x0000000000000000       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_esco_tx_length
+                0x0000000000000000       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_esco_rx_length
+                0x0000000000000000       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_tx_edr_delay
+                0x0000000000000000       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_rx_edr_delay
+                0x0000000000000000       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.set_win_ext
+                0x0000000000000000       0x20 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text.BB_debug_sel
+                0x0000000000000000       0x24 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .text.att_rf_set_ble_1m
+                0x0000000000000000        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .text.att_rf_set_ble_2m
+                0x0000000000000000        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.ATTMP_modem_config_le_mode.part.1
+                0x0000000000000000       0x16 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.InitModemTxEachPacket
+                0x0000000000000000        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.InitModemRxEachPacket
+                0x0000000000000000        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.modem_debug_rx_complete_cbk
+                0x0000000000000000        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.modem_debug_rx_header_cbk
+                0x0000000000000000        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.ConfigModemSyncWord
+                0x0000000000000000        0xe /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.AGC_get_Packet_RSSI
+                0x0000000000000000       0xbc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.AGC_get_background_RSSI
+                0x0000000000000000       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.modem_agc_gain_mode
+                0x0000000000000000        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.ATTMP_modem_config_le_mode
+                0x0000000000000000       0x30 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.InitModem_ble
+                0x0000000000000000       0x2c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.set_modem_rx_test_mode
+                0x0000000000000000        0xc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.clear_modem_rx_test_mode
+                0x0000000000000000        0xc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text.AGC_get_inband_RSSI
+                0x0000000000000000       0x32 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.InitFreqOffset_reg
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.agcobservation
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.bgrssi_rpt
+                0x0000000000000000        0x1 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.count_CRC
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.dpcrssi   0x0000000000000000        0x1 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.dpcrssi_rpt
+                0x0000000000000000        0x1 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.gain_st0  0x0000000000000000        0x1 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.gain_st1  0x0000000000000000        0x1 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.outband_dbm
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.packet_count
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.payload_buff_addr_1
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.payload_buffer_addr
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.printf_flag
+                0x0000000000000000        0x1 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .bss.state_agcobservation
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .data.payload_addr
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .data.payload_buffer_len
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .text.cpu_udelay
+                0x0000000000000000        0x8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .text.Efuse_Read_32Bits
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .text.read_adjust_cap
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .bss.data_malloc
+                0x0000000000000000       0xc8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .bss.data_malloc_cnt
+                0x0000000000000000        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .text          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .data          0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .bss           0x0000000000000000        0x0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .comment       0x0000000000000000       0x3b /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .data          0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_divsi3.o)
+ .bss           0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_divsi3.o)
+ .data          0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_udivsi3.o)
+ .bss           0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_udivsi3.o)
+ .data          0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_modsi3.o)
+ .bss           0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_modsi3.o)
+ .data          0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_umodsi3.o)
+ .bss           0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_umodsi3.o)
+ .data          0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_csky_case_uqi.o)
+ .bss           0x0000000000000000        0x0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_csky_case_uqi.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+pattern_ibank    0x0000000000061000 0x0000000000005000
+flash            0x0000000000100000 0x0000000000100000
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+
+/DISCARD/
+ *(.comment)
+ *(.eh_frame)
+ *(.eh_frame_hdr)
+ *(.eh_frame_entry)
+ *(.MIPS.abiflags)
+ *(.MIPS.options)
+ *(.options)
+ *(.pdr)
+ *(.reginfo)
+
+.text           0x0000000000061000     0x42c0 load address 0x0000000000100000
+                0x0000000000061000                __core_c_code_start = .
+ *(.entry)
+ .entry         0x0000000000061000       0x70 ./../ap_autotest_mptest_sub.o
+                0x0000000000061000                pattern_main
+ *(.text*)
+ .text.att_bttool_tx_begin
+                0x0000000000061070       0x84 ./../ap_autotest_mptest.o
+                0x0000000000061070                att_bttool_tx_begin
+ .text.att_bttool_tx_stop
+                0x00000000000610f4        0xe ./../ap_autotest_mptest.o
+                0x00000000000610f4                att_bttool_tx_stop
+ *fill*         0x0000000000061102        0x2 
+ .text.att_cfo_result_calc
+                0x0000000000061104      0x148 ./../ap_autotest_mptest.o
+                0x0000000000061104                att_cfo_result_calc
+ .text.att_ber_calc_result
+                0x000000000006124c       0xe8 ./../ap_autotest_mptest.o
+                0x000000000006124c                att_ber_calc_result
+ .text.att_mp_cfo_test
+                0x0000000000061334      0x1e8 ./../ap_autotest_mptest.o
+                0x0000000000061334                att_mp_cfo_test
+ .text.mp_manager_param_init
+                0x000000000006151c       0x24 ./../ap_autotest_mptest_task.o
+                0x000000000006151c                mp_manager_param_init
+ .text.mp_manager_packet_init
+                0x0000000000061540       0x2c ./../ap_autotest_mptest_task.o
+                0x0000000000061540                mp_manager_packet_init
+ .text.mp_manager_callback
+                0x000000000006156c       0x18 ./../ap_autotest_mptest_task.o
+                0x000000000006156c                mp_manager_callback
+ .text.mp_bt_control_handle
+                0x0000000000061584      0x100 ./../ap_autotest_mptest_task.o
+                0x0000000000061584                mp_bt_control_handle
+ .text.mp_task_rx_start
+                0x0000000000061684       0x50 ./../ap_autotest_mptest_task.o
+                0x0000000000061684                mp_task_rx_start
+ .text.mp_task_rx_stop
+                0x00000000000616d4       0x3c ./../ap_autotest_mptest_task.o
+                0x00000000000616d4                mp_task_rx_stop
+ .text.mp_task_stop_sync
+                0x0000000000061710       0x30 ./../ap_autotest_mptest_task.o
+                0x0000000000061710                mp_task_stop_sync
+ .text.mp_init_sync
+                0x0000000000061740       0x90 ./../ap_autotest_mptest_task.o
+                0x0000000000061740                mp_init_sync
+ .text.mp_exit  0x00000000000617d0       0x4c ./../ap_autotest_mptest_task.o
+                0x00000000000617d0                mp_exit
+ .text.mp_cfo_cbk
+                0x000000000006181c       0x48 ./../ap_autotest_mptest_sub.o
+ .text.act_test_report_mptest_result
+                0x0000000000061864      0x354 ./../ap_autotest_mptest_sub.o
+                0x0000000000061864                act_test_report_mptest_result
+ .text.read_trim_cap_efuse
+                0x0000000000061bb8       0x1c ./../ap_autotest_mptest_sub.o
+                0x0000000000061bb8                read_trim_cap_efuse
+ .text.att_write_trim_cap
+                0x0000000000061bd4       0x80 ./../ap_autotest_mptest_sub.o
+                0x0000000000061bd4                att_write_trim_cap
+ .text.calc_c   0x0000000000061c54       0x1e ./../ap_autotest_mptest_sub.o
+                0x0000000000061c54                calc_c
+ *fill*         0x0000000000061c72        0x2 
+ .text.ber_test_cbk
+                0x0000000000061c74       0x60 ./../ap_autotest_mptest_sub.o
+ .text.ber_test_channel
+                0x0000000000061cd4       0xc0 ./../ap_autotest_mptest_sub.o
+                0x0000000000061cd4                ber_test_channel
+ .text.mp_cfo_test
+                0x0000000000061d94       0xb0 ./../ap_autotest_mptest_sub.o
+                0x0000000000061d94                mp_cfo_test
+ .text.att_mp_test
+                0x0000000000061e44      0x298 ./../ap_autotest_mptest_sub.o
+                0x0000000000061e44                att_mp_test
+ .text.att_mp_read_test
+                0x00000000000620dc      0x274 ./../ap_autotest_mptest_sub.o
+                0x00000000000620dc                att_mp_read_test
+ .text.act_test_read_mptest_arg
+                0x0000000000062350      0x21c ./../ap_autotest_mptest_sub.o
+                0x0000000000062350                act_test_read_mptest_arg
+ .text.act_test_read_mptest_read_arg
+                0x000000000006256c      0x184 ./../ap_autotest_mptest_sub.o
+                0x000000000006256c                act_test_read_mptest_read_arg
+ .text.k_busy_wait
+                0x00000000000626f0        0xe /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+                0x00000000000626f0                k_busy_wait
+ .text.memset   0x00000000000626fe        0xc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+                0x00000000000626fe                memset
+ .text.memcpy   0x000000000006270a        0xc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+                0x000000000006270a                memcpy
+ .text.unicode_to_uint8
+                0x0000000000062716       0x30 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .text.unicode_to_int
+                0x0000000000062746       0x40 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+                0x0000000000062746                unicode_to_int
+ .text.act_test_parse_test_arg
+                0x0000000000062786       0x4e /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+                0x0000000000062786                act_test_parse_test_arg
+ .text.print_log
+                0x00000000000627d4      0x1d0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+                0x00000000000627d4                print_log
+ .text._arch_irq_disable
+                0x00000000000629a4       0x30 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x00000000000629a4                _arch_irq_disable
+ .text.byte_to_unicode
+                0x00000000000629d4       0x20 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x00000000000629d4                byte_to_unicode
+ .text.int32_to_unicode
+                0x00000000000629f4       0x7a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x00000000000629f4                int32_to_unicode
+ *fill*         0x0000000000062a6e        0x2 
+ .text.att_write_data
+                0x0000000000062a70       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062a70                att_write_data
+ .text.att_read_data
+                0x0000000000062a84       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062a84                att_read_data
+ .text.act_test_report_result
+                0x0000000000062a98       0x42 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062a98                act_test_report_result
+ *fill*         0x0000000000062ada        0x2 
+ .text.printk   0x0000000000062adc       0x30 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062adc                printk
+ .text.k_uptime_get_32
+                0x0000000000062b0c       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062b0c                k_uptime_get_32
+ .text.k_sem_init
+                0x0000000000062b20       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062b20                k_sem_init
+ .text.k_sem_give
+                0x0000000000062b34       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062b34                k_sem_give
+ .text.k_sem_take
+                0x0000000000062b48       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062b48                k_sem_take
+ .text.z_malloc
+                0x0000000000062b5c       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062b5c                z_malloc
+ .text.free     0x0000000000062b70       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062b70                free
+ .text.k_sleep  0x0000000000062b84       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062b84                k_sleep
+ .text.att_cmd_send
+                0x0000000000062b98       0x64 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062b98                att_cmd_send
+ .text.k_thread_create
+                0x0000000000062bfc       0x3c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062bfc                k_thread_create
+ .text.freq_compensation_read
+                0x0000000000062c38       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062c38                freq_compensation_read
+ .text.freq_compensation_write
+                0x0000000000062c4c       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062c4c                freq_compensation_write
+ .text.att_get_test_mode
+                0x0000000000062c60        0xc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000062c60                att_get_test_mode
+ .text.delayXus
+                0x0000000000062c6c       0x1a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062c6c                delayXus
+ *fill*         0x0000000000062c86        0x2 
+ .text.mp_sys_free_irq
+                0x0000000000062c88       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062c88                mp_sys_free_irq
+ .text.mp_get_hosc_cap
+                0x0000000000062ca0       0x34 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062ca0                mp_get_hosc_cap
+ .text.mp_set_hosc_cap
+                0x0000000000062cd4       0x50 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062cd4                mp_set_hosc_cap
+ .text.mp_system_hardware_init
+                0x0000000000062d24       0xa8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062d24                mp_system_hardware_init
+ .text.mp_system_hardware_deinit
+                0x0000000000062dcc       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062dcc                mp_system_hardware_deinit
+ .text.mp_Packet_Param_Setting
+                0x0000000000062de8       0x28 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062de8                mp_Packet_Param_Setting
+ .text.mp_set_no_encrypt
+                0x0000000000062e10       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062e10                mp_set_no_encrypt
+ .text.mp_controller_free_irq
+                0x0000000000062e20        0xa /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062e20                mp_controller_free_irq
+ *fill*         0x0000000000062e2a        0x2 
+ .text.mp_set_packet_param
+                0x0000000000062e2c       0x38 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062e2c                mp_set_packet_param
+ .text.mp_clear_single_tone_tx_mode
+                0x0000000000062e64        0xa /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062e64                mp_clear_single_tone_tx_mode
+ .text.PRBS15_bit
+                0x0000000000062e6e       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062e6e                PRBS15_bit
+ .text.PRBS9_bit
+                0x0000000000062e8a       0x1a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062e8a                PRBS9_bit
+ .text.mp_buffer_data_prepare
+                0x0000000000062ea4       0xf0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062ea4                mp_buffer_data_prepare
+ .text.mp_get_rx_report
+                0x0000000000062f94       0x32 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062f94                mp_get_rx_report
+ *fill*         0x0000000000062fc6        0x2 
+ .text.mp_compare_bit_data
+                0x0000000000062fc8       0x54 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000062fc8                mp_compare_bit_data
+ .text.mp_rx_packet_dealwith
+                0x000000000006301c       0xb8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x000000000006301c                mp_rx_packet_dealwith
+ .text.mp_rx_packet_analysis
+                0x00000000000630d4       0x88 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x00000000000630d4                mp_rx_packet_analysis
+ .text.PTA_MFP_init
+                0x000000000006315c       0x94 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x000000000006315c                PTA_MFP_init
+ .text.set_PTA_GIO_PULSE_VALUE
+                0x00000000000631f0       0x58 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x00000000000631f0                set_PTA_GIO_PULSE_VALUE
+ .text.modem_rf_gio_setting
+                0x0000000000063248       0x86 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000063248                modem_rf_gio_setting
+ *fill*         0x00000000000632ce        0x2 
+ .text.mp_modem_rf_init
+                0x00000000000632d0       0xac /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x00000000000632d0                mp_modem_rf_init
+ .text.mp_core_init
+                0x000000000006337c       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x000000000006337c                mp_core_init
+ .text.clear_PTA_GIO_override
+                0x000000000006338c       0x4c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x000000000006338c                clear_PTA_GIO_override
+ .text.set_PTA_GIO_override
+                0x00000000000633d8       0x64 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x00000000000633d8                set_PTA_GIO_override
+ .text.mp_tx_packet_init
+                0x000000000006343c       0x5c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x000000000006343c                mp_tx_packet_init
+ .text.mp_baseband_packet_send
+                0x0000000000063498      0x148 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000063498                mp_baseband_packet_send
+ .text.mp_packet_send_process
+                0x00000000000635e0       0xb8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x00000000000635e0                mp_packet_send_process
+ .text.mp_rx_packet_init
+                0x0000000000063698       0x5c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000063698                mp_rx_packet_init
+ .text.mp_baseband_packet_receive
+                0x00000000000636f4      0x268 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x00000000000636f4                mp_baseband_packet_receive
+ .text.mp_packet_receive_process
+                0x000000000006395c      0x134 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x000000000006395c                mp_packet_receive_process
+ .text.RMU_reset_baseband
+                0x0000000000063a90       0x16 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063a90                RMU_reset_baseband
+ *fill*         0x0000000000063aa6        0x2 
+ .text.init_baseband_clk
+                0x0000000000063aa8       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063aa8                init_baseband_clk
+ .text.init_SER
+                0x0000000000063ab8       0x34 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063ab8                init_SER
+ .text.clear_GIO_override
+                0x0000000000063aec       0x4c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063aec                clear_GIO_override
+ .text.set_GIO_override
+                0x0000000000063b38       0x60 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063b38                set_GIO_override
+ .text.set_GIO_PULSE_VALUE
+                0x0000000000063b98       0x58 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063b98                set_GIO_PULSE_VALUE
+ .text.set_RF_ACTIVE_COMB
+                0x0000000000063bf0       0x20 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063bf0                set_RF_ACTIVE_COMB
+ .text.set_MODEM_EN_COMB
+                0x0000000000063c10       0x24 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063c10                set_MODEM_EN_COMB
+ .text.wait_timer_n
+                0x0000000000063c34       0x3c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063c34                wait_timer_n
+ .text.set_classic_role
+                0x0000000000063c70       0x24 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063c70                set_classic_role
+ .text.set_page_mode
+                0x0000000000063c94       0x24 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063c94                set_page_mode
+ .text.set_classic_sync_word
+                0x0000000000063cb8        0xc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063cb8                set_classic_sync_word
+ .text.set_am_address
+                0x0000000000063cc4       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063cc4                set_am_address
+ .text.set_crc_init
+                0x0000000000063cdc       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063cdc                set_crc_init
+ .text.set_tx_flow
+                0x0000000000063cf4       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063cf4                set_tx_flow
+ .text.set_tx_arqn
+                0x0000000000063d0c       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063d0c                set_tx_arqn
+ .text.set_tx_seqn
+                0x0000000000063d24       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063d24                set_tx_seqn
+ .text.set_tx_l_ch
+                0x0000000000063d3c       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063d3c                set_tx_l_ch
+ .text.set_tx_p_flow
+                0x0000000000063d54       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063d54                set_tx_p_flow
+ .text.set_tx_payload_length
+                0x0000000000063d6c       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063d6c                set_tx_payload_length
+ .text.set_tx_packet_type
+                0x0000000000063d84       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063d84                set_tx_packet_type
+ .text.set_tx_mode
+                0x0000000000063da0       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063da0                set_tx_mode
+ .text.set_rx_mode
+                0x0000000000063db0       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063db0                set_rx_mode
+ .text.set_tx_delay
+                0x0000000000063dc8       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063dc8                set_tx_delay
+ .text.set_rx_delay
+                0x0000000000063de0       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063de0                set_rx_delay
+ .text.set_am_addr_abort
+                0x0000000000063df8       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063df8                set_am_addr_abort
+ .text.set_fec_err_abort
+                0x0000000000063e10       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063e10                set_fec_err_abort
+ .text.set_acl_edr_pkt
+                0x0000000000063e2c       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063e2c                set_acl_edr_pkt
+ .text.set_esco_edr_pkt
+                0x0000000000063e48       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                0x0000000000063e48                set_esco_edr_pkt
+ .text.RF_TxIF_Setting
+                0x0000000000063e64       0x34 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+                0x0000000000063e64                RF_TxIF_Setting
+ .text.RF_RxIF_Setting
+                0x0000000000063e98       0x34 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+                0x0000000000063e98                RF_RxIF_Setting
+ .text.RF_Txpower_Setting
+                0x0000000000063ecc       0x24 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+                0x0000000000063ecc                RF_Txpower_Setting
+ .text.ATS283F_Init_RFchip
+                0x0000000000063ef0       0x3c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+                0x0000000000063ef0                ATS283F_Init_RFchip
+ .text.txwaveformout_sel
+                0x0000000000063f2c       0x58 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+                0x0000000000063f2c                txwaveformout_sel
+ .text.ConfigModemLEMode
+                0x0000000000063f84       0x28 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+                0x0000000000063f84                ConfigModemLEMode
+ .text.att_InitModem
+                0x0000000000063fac       0xf0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+                0x0000000000063fac                att_InitModem
+ .text.ATTMP_modem_log
+                0x000000000006409c       0x40 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+                0x000000000006409c                ATTMP_modem_log
+ .text.ATTMP_us_delay
+                0x00000000000640dc        0x8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+                0x00000000000640dc                ATTMP_us_delay
+ .text.ATTMP_bb_write_rf_reg
+                0x00000000000640e4       0x1c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+                0x00000000000640e4                ATTMP_bb_write_rf_reg
+ .text.ATTMP_bb_read_rf_reg
+                0x0000000000064100       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+                0x0000000000064100                ATTMP_bb_read_rf_reg
+ .text.ATTMP_bb_set_gio_override
+                0x0000000000064118        0x8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+                0x0000000000064118                ATTMP_bb_set_gio_override
+ .text.efuse_read_rf_pga
+                0x0000000000064120        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+                0x0000000000064120                efuse_read_rf_pga
+ .text.efuse_read_rf_powertable_id
+                0x0000000000064124        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+                0x0000000000064124                efuse_read_rf_powertable_id
+ .text.efuse_read_rf_avdd
+                0x0000000000064128        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+                0x0000000000064128                efuse_read_rf_avdd
+ .text.ATTMP_rf_get_rx_freq_rom
+                0x000000000006412c        0x8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                0x000000000006412c                ATTMP_rf_get_rx_freq_rom
+ .text.ATTMP_rf_get_tx_freq_rom
+                0x0000000000064134        0x8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                0x0000000000064134                ATTMP_rf_get_tx_freq_rom
+ .text.ATTMP_rf_get_tx_decap_rom
+                0x000000000006413c       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                0x000000000006413c                ATTMP_rf_get_tx_decap_rom
+ .text.ATTMP_rf_get_rx_decap_rom
+                0x0000000000064150       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                0x0000000000064150                ATTMP_rf_get_rx_decap_rom
+ .text._rf_avdd_efuse_deal
+                0x0000000000064164       0x3a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ *fill*         0x000000000006419e        0x2 
+ .text.ATTMP_rf_get_tx_power_rom
+                0x00000000000641a0       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                0x00000000000641a0                ATTMP_rf_get_tx_power_rom
+ .text._init_rc_calibration
+                0x00000000000641b4       0x98 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .text._cali_rf_channel_dcap
+                0x000000000006424c       0x40 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .text._get_dcap_mid_val.constprop.0
+                0x000000000006428c       0x46 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ *fill*         0x00000000000642d2        0x2 
+ .text._apll_per_chn_calibration
+                0x00000000000642d4      0x328 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .text._init_apll_freq_calibration
+                0x00000000000645fc       0x70 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .text.ATTMP_rf_init
+                0x000000000006466c      0x194 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                0x000000000006466c                ATTMP_rf_init
+ .text.rf_init_not_efuse
+                0x0000000000064800       0x4c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                0x0000000000064800                rf_init_not_efuse
+ .text          0x000000000006484c       0x70 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_divsi3.o)
+                0x000000000006484c                __div32
+                0x000000000006484c                __divsi3
+ .text          0x00000000000648bc       0x4a /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_udivsi3.o)
+                0x00000000000648bc                __udivsi3
+                0x00000000000648bc                __udiv32
+ *fill*         0x0000000000064906        0x2 
+ .text          0x0000000000064908       0x52 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_modsi3.o)
+                0x0000000000064908                __rem32
+                0x0000000000064908                __modsi3
+ *fill*         0x000000000006495a        0x2 
+ .text          0x000000000006495c       0x30 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_umodsi3.o)
+                0x000000000006495c                __umodsi3
+                0x000000000006495c                __urem32
+ .text          0x000000000006498c       0x14 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_csky_case_uqi.o)
+                0x000000000006498c                ___gnu_csky_case_uqi
+ *(.rodata*)
+ .rodata.att_ber_calc_result.str1.1
+                0x00000000000649a0       0x10 ./../ap_autotest_mptest.o
+ .rodata.att_bttool_tx_begin.str1.1
+                0x00000000000649b0       0x1a ./../ap_autotest_mptest.o
+ .rodata.att_cfo_result_calc.str1.1
+                0x00000000000649ca        0xf ./../ap_autotest_mptest.o
+ .rodata.att_mp_cfo_test.str1.1
+                0x00000000000649d9      0x185 ./../ap_autotest_mptest.o
+ .rodata.mp_bt_control_handle.str1.1
+                0x0000000000064b5e       0x41 ./../ap_autotest_mptest_task.o
+ .rodata.mp_exit.str1.1
+                0x0000000000064b9f       0x19 ./../ap_autotest_mptest_task.o
+ .rodata.mp_init_sync.str1.1
+                0x0000000000064bb8       0x43 ./../ap_autotest_mptest_task.o
+ .rodata.mp_task_rx_stop.str1.1
+                0x0000000000064bfb        0xf ./../ap_autotest_mptest_task.o
+ .rodata.mp_task_tx_start.str1.1
+                0x0000000000064c0a       0x14 ./../ap_autotest_mptest_task.o
+ .rodata.act_test_read_mptest_arg.str1.1
+                0x0000000000064c1e        0xf ./../ap_autotest_mptest_sub.o
+ .rodata.act_test_report_mptest_result.str1.1
+                0x0000000000064c2d       0x4b ./../ap_autotest_mptest_sub.o
+ .rodata.att_mp_read_test.str1.1
+                0x0000000000064c78       0xbf ./../ap_autotest_mptest_sub.o
+ .rodata.att_mp_test.str1.1
+                0x0000000000064d37      0x102 ./../ap_autotest_mptest_sub.o
+ .rodata.att_write_trim_cap.str1.1
+                0x0000000000064e39       0x4a ./../ap_autotest_mptest_sub.o
+ .rodata.ber_test_channel.str1.1
+                0x0000000000064e83        0xc ./../ap_autotest_mptest_sub.o
+ .rodata.mp_cfo_test.str1.1
+                0x0000000000064e8f       0x24 ./../ap_autotest_mptest_sub.o
+ .rodata.digits
+                0x0000000000064eb3       0x10 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+                0x0000000000064eb3                digits
+ .rodata.print_log.str1.1
+                0x0000000000064ec3        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .rodata.att_cmd_send.str1.1
+                0x0000000000064ec7       0x22 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .rodata.CSWTCH.84
+                0x0000000000064ee9        0x3 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .rodata.mp_get_hosc_cap.str1.1
+                0x0000000000064eec       0x18 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .rodata.mp_packet_receive_process.str1.1
+                0x0000000000064f04       0x34 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .rodata.mp_packet_send_process.str1.1
+                0x0000000000064f38        0xd /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .rodata.mp_rx_packet_dealwith.str1.1
+                0x0000000000064f45       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .rodata.mp_set_hosc_cap.str1.1
+                0x0000000000064f62       0x21 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .rodata.mp_tx_packet_init.str1.1
+                0x0000000000064f83       0x17 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .rodata.RF_RxIF_Setting.str1.1
+                0x0000000000064f9a       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .rodata.RF_TxIF_Setting.str1.1
+                0x0000000000064fae       0x14 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .rodata.RF_Txpower_Setting.str1.1
+                0x0000000000064fc2       0x1a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .rodata        0x0000000000064fdc      0x1c6 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .rodata.ATTMP_rf_init.str1.1
+                0x00000000000651a2       0x6d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .rodata._apll_per_chn_calibration.str1.1
+                0x000000000006520f       0x92 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                                         0xce (size before relaxing)
+ .rodata._init_rc_calibration.str1.1
+                0x00000000000652a1        0xe /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .rodata.rf_init_not_efuse.str1.1
+                0x00000000000652af        0xf /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                0x00000000000652c0                . = ALIGN (0x8)
+ *fill*         0x00000000000652be        0x2 
+                0x00000000000652c0                __core_c_code_end = .
+                0x00000000000652c0                __data_ram_start = .
+ *(.data*)
+                0x00000000000652c0                . = ALIGN (0x8)
+                0x00000000000652c0                __data_ram_end = .
+
+.rela.dyn       0x00000000000652c0        0x0 load address 0x00000000001042c0
+ .rela.entry    0x00000000000652c0        0x0 ./../ap_autotest_mptest_sub.o
+
+.bss            0x00000000000652c0      0xcd4 load address 0x00000000001042c0
+                0x00000000000652c0                __bss_start = .
+ *(.bss*)
+ .bss.mp.3193   0x00000000000652c0      0xa9c ./../ap_autotest_mptest_task.o
+ .bss.mp_manager_ptr
+                0x0000000000065d5c        0x4 ./../ap_autotest_mptest_task.o
+                0x0000000000065d5c                mp_manager_ptr
+ .bss.mp_thread_status
+                0x0000000000065d60        0x1 ./../ap_autotest_mptest_task.o
+ *fill*         0x0000000000065d61        0x3 
+ .bss.p_mp      0x0000000000065d64        0x4 ./../ap_autotest_mptest_task.o
+                0x0000000000065d64                p_mp
+ .bss.mp_test   0x0000000000065d68        0x4 ./../ap_autotest_mptest_sub.o
+                0x0000000000065d68                mp_test
+ .bss.return_data
+                0x0000000000065d6c        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000065d6c                return_data
+ .bss.self      0x0000000000065d70        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000065d70                self
+ .bss.trans_bytes
+                0x0000000000065d74        0x2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                0x0000000000065d74                trans_bytes
+ *fill*         0x0000000000065d76        0x2 
+ .bss.modem_backoff
+                0x0000000000065d78        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000065d78                modem_backoff
+ .bss.modem_bt_index
+                0x0000000000065d7c        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000065d7c                modem_bt_index
+ .bss.mp_core_manager_ptr
+                0x0000000000065d80        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                0x0000000000065d80                mp_core_manager_ptr
+ .bss.mp_irq_handler_bt_baseband
+                0x0000000000065d84        0x4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .bss.nModemCtl
+                0x0000000000065d88        0xc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+                0x0000000000065d88                nModemCtl
+ .bss.rf_dcap_rx
+                0x0000000000065d94       0x80 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .bss.rf_dcap_tx
+                0x0000000000065e14       0x80 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .bss.rf_txpower_table
+                0x0000000000065e94      0x100 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ *(COMMON*)
+ *(.sbss)
+ *(.common)
+ *(common)
+                0x0000000000065f94                . = ALIGN (0x4)
+                0x0000000000065f94                __bss_end = .
+LOAD ./../ap_autotest_mptest.o
+LOAD ./../ap_autotest_mptest_task.o
+LOAD ./../ap_autotest_mptest_sub.o
+LOAD /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a
+LOAD /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a
+LOAD /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a
+OUTPUT(p05_rx.elf elf32-csky-little)
+
+.debug_info     0x0000000000000000    0x100a1
+ .debug_info    0x0000000000000000     0x1449 ./../ap_autotest_mptest.o
+ .debug_info    0x0000000000001449     0x14b9 ./../ap_autotest_mptest_task.o
+ .debug_info    0x0000000000002902     0x1aa6 ./../ap_autotest_mptest_sub.o
+ .debug_info    0x00000000000043a8     0x1728 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .debug_info    0x0000000000005ad0     0x1269 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .debug_info    0x0000000000006d39     0x10d6 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .debug_info    0x0000000000007e0f     0x2040 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .debug_info    0x0000000000009e4f     0x1ef3 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .debug_info    0x000000000000bd42      0xfb1 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .debug_info    0x000000000000ccf3      0x7fc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .debug_info    0x000000000000d4ef      0xf4e /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .debug_info    0x000000000000e43d      0xa35 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .debug_info    0x000000000000ee72      0xca3 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .debug_info    0x000000000000fb15      0x11c /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_divsi3.o)
+ .debug_info    0x000000000000fc31      0x11c /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_udivsi3.o)
+ .debug_info    0x000000000000fd4d      0x11c /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_modsi3.o)
+ .debug_info    0x000000000000fe69      0x11c /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_umodsi3.o)
+ .debug_info    0x000000000000ff85      0x11c /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_csky_case_uqi.o)
+
+.debug_abbrev   0x0000000000000000     0x24ba
+ .debug_abbrev  0x0000000000000000      0x2cc ./../ap_autotest_mptest.o
+ .debug_abbrev  0x00000000000002cc      0x2ea ./../ap_autotest_mptest_task.o
+ .debug_abbrev  0x00000000000005b6      0x34f ./../ap_autotest_mptest_sub.o
+ .debug_abbrev  0x0000000000000905      0x131 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .debug_abbrev  0x0000000000000a36      0x2da /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .debug_abbrev  0x0000000000000d10      0x294 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .debug_abbrev  0x0000000000000fa4      0x41d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .debug_abbrev  0x00000000000013c1      0x456 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .debug_abbrev  0x0000000000001817      0x21d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .debug_abbrev  0x0000000000001a34      0x182 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .debug_abbrev  0x0000000000001bb6      0x2e4 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .debug_abbrev  0x0000000000001e9a      0x2b2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .debug_abbrev  0x000000000000214c      0x30a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .debug_abbrev  0x0000000000002456       0x14 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_divsi3.o)
+ .debug_abbrev  0x000000000000246a       0x14 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x000000000000247e       0x14 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_modsi3.o)
+ .debug_abbrev  0x0000000000002492       0x14 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_umodsi3.o)
+ .debug_abbrev  0x00000000000024a6       0x14 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_csky_case_uqi.o)
+
+.debug_loc      0x0000000000000000     0x4cdf
+ .debug_loc     0x0000000000000000      0x864 ./../ap_autotest_mptest.o
+ .debug_loc     0x0000000000000864      0x2a4 ./../ap_autotest_mptest_task.o
+ .debug_loc     0x0000000000000b08      0xaea ./../ap_autotest_mptest_sub.o
+ .debug_loc     0x00000000000015f2      0x1ca /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .debug_loc     0x00000000000017bc      0x621 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .debug_loc     0x0000000000001ddd      0x40c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .debug_loc     0x00000000000021e9     0x1332 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .debug_loc     0x000000000000351b      0xbe7 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .debug_loc     0x0000000000004102      0x47e /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .debug_loc     0x0000000000004580       0x75 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .debug_loc     0x00000000000045f5      0x172 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .debug_loc     0x0000000000004767       0x7d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .debug_loc     0x00000000000047e4      0x4fb /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+
+.debug_aranges  0x0000000000000000      0x8e0
+ .debug_aranges
+                0x0000000000000000       0x40 ./../ap_autotest_mptest.o
+ .debug_aranges
+                0x0000000000000040       0x70 ./../ap_autotest_mptest_task.o
+ .debug_aranges
+                0x00000000000000b0       0x80 ./../ap_autotest_mptest_sub.o
+ .debug_aranges
+                0x0000000000000130       0x48 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .debug_aranges
+                0x0000000000000178       0x58 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .debug_aranges
+                0x00000000000001d0       0x20 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .debug_aranges
+                0x00000000000001f0      0x1a8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .debug_aranges
+                0x0000000000000398      0x180 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .debug_aranges
+                0x0000000000000518      0x188 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .debug_aranges
+                0x00000000000006a0       0x40 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .debug_aranges
+                0x00000000000006e0       0x90 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .debug_aranges
+                0x0000000000000770       0x50 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .debug_aranges
+                0x00000000000007c0       0x80 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .debug_aranges
+                0x0000000000000840       0x20 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_divsi3.o)
+ .debug_aranges
+                0x0000000000000860       0x20 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x0000000000000880       0x20 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_modsi3.o)
+ .debug_aranges
+                0x00000000000008a0       0x20 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_umodsi3.o)
+ .debug_aranges
+                0x00000000000008c0       0x20 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_csky_case_uqi.o)
+
+.debug_line     0x0000000000000000     0x421a
+ .debug_line    0x0000000000000000      0x48c ./../ap_autotest_mptest.o
+ .debug_line    0x000000000000048c      0x44e ./../ap_autotest_mptest_task.o
+ .debug_line    0x00000000000008da      0x67a ./../ap_autotest_mptest_sub.o
+ .debug_line    0x0000000000000f54      0x198 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .debug_line    0x00000000000010ec      0x3ac /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .debug_line    0x0000000000001498      0x2fc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .debug_line    0x0000000000001794      0x6cc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .debug_line    0x0000000000001e60      0x9f2 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .debug_line    0x0000000000002852      0x667 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .debug_line    0x0000000000002eb9      0x2f7 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .debug_line    0x00000000000031b0      0x483 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .debug_line    0x0000000000003633      0x32a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .debug_line    0x000000000000395d      0x506 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .debug_line    0x0000000000003e63       0xce /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_divsi3.o)
+ .debug_line    0x0000000000003f31       0xc4 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_udivsi3.o)
+ .debug_line    0x0000000000003ff5       0xc0 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_modsi3.o)
+ .debug_line    0x00000000000040b5       0xb8 /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_umodsi3.o)
+ .debug_line    0x000000000000416d       0xad /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_csky_case_uqi.o)
+
+.debug_str      0x0000000000000000     0x46cb
+ .debug_str     0x0000000000000000      0xc5c ./../ap_autotest_mptest.o
+                                        0xdb6 (size before relaxing)
+ .debug_str     0x0000000000000c5c      0x4ea ./../ap_autotest_mptest_task.o
+                                        0xf5f (size before relaxing)
+ .debug_str     0x0000000000001146      0x447 ./../ap_autotest_mptest_sub.o
+                                       0x11bf (size before relaxing)
+ .debug_str     0x000000000000158d      0xd50 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+                                       0x1123 (size before relaxing)
+ .debug_str     0x00000000000022dd      0x24e /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+                                        0xb71 (size before relaxing)
+ .debug_str     0x000000000000252b       0x71 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+                                        0xa1a (size before relaxing)
+ .debug_str     0x000000000000259c      0x3fc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+                                        0xe3a (size before relaxing)
+ .debug_str     0x0000000000002998      0xfec /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+                                       0x1500 (size before relaxing)
+ .debug_str     0x0000000000003984      0x3e6 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+                                        0xa4d (size before relaxing)
+ .debug_str     0x0000000000003d6a       0xd8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+                                        0x5ed (size before relaxing)
+ .debug_str     0x0000000000003e42      0x41a /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+                                        0xbfb (size before relaxing)
+ .debug_str     0x000000000000425c      0x15d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+                                        0x7f1 (size before relaxing)
+ .debug_str     0x00000000000043b9      0x312 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+                                        0x837 (size before relaxing)
+
+.csky_stack_size
+                0x0000000000000000      0x594
+ .csky_stack_size
+                0x0000000000000000       0x2c ./../ap_autotest_mptest.o
+ *fill*         0x000000000000002c        0x4 
+ .csky_stack_size
+                0x0000000000000030       0x54 ./../ap_autotest_mptest_task.o
+ *fill*         0x0000000000000084        0xc 
+ .csky_stack_size
+                0x0000000000000090       0x6c ./../ap_autotest_mptest_sub.o
+ *fill*         0x00000000000000fc        0x4 
+ .csky_stack_size
+                0x0000000000000100       0x34 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ *fill*         0x0000000000000134        0xc 
+ .csky_stack_size
+                0x0000000000000140       0x34 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ *fill*         0x0000000000000174        0xc 
+ .csky_stack_size
+                0x0000000000000180        0xc /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ *fill*         0x000000000000018c        0x4 
+ .csky_stack_size
+                0x0000000000000190      0x174 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ *fill*         0x0000000000000304        0xc 
+ .csky_stack_size
+                0x0000000000000310      0x124 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ *fill*         0x0000000000000434        0xc 
+ .csky_stack_size
+                0x0000000000000440       0x54 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ *fill*         0x0000000000000494        0xc 
+ .csky_stack_size
+                0x00000000000004a0       0x24 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ *fill*         0x00000000000004c4        0xc 
+ .csky_stack_size
+                0x00000000000004d0       0x44 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ *fill*         0x0000000000000514        0xc 
+ .csky_stack_size
+                0x0000000000000520       0x2c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ *fill*         0x000000000000054c        0x4 
+ .csky_stack_size
+                0x0000000000000550       0x44 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+
+.csky.attributes
+                0x0000000000000000        0xf
+ .csky.attributes
+                0x0000000000000000       0x1d ./../ap_autotest_mptest.o
+ .csky.attributes
+                0x000000000000001d       0x1d ./../ap_autotest_mptest_task.o
+ .csky.attributes
+                0x000000000000003a       0x1d ./../ap_autotest_mptest_sub.o
+ .csky.attributes
+                0x0000000000000057       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .csky.attributes
+                0x0000000000000074       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .csky.attributes
+                0x0000000000000091       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .csky.attributes
+                0x00000000000000ae       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .csky.attributes
+                0x00000000000000cb       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .csky.attributes
+                0x00000000000000e8       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .csky.attributes
+                0x0000000000000105       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .csky.attributes
+                0x0000000000000122       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .csky.attributes
+                0x000000000000013f       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .csky.attributes
+                0x000000000000015c       0x1d /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+ .csky.attributes
+                0x0000000000000179       0x1d /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_divsi3.o)
+ .csky.attributes
+                0x0000000000000196       0x1d /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_udivsi3.o)
+ .csky.attributes
+                0x00000000000001b3       0x1d /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_modsi3.o)
+ .csky.attributes
+                0x00000000000001d0       0x1d /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_umodsi3.o)
+ .csky.attributes
+                0x00000000000001ed       0x1d /opt/csky-elfabiv2/bin/../lib/gcc/csky-elfabiv2/6.3.0/ck802/libgcc.a(_csky_case_uqi.o)
+
+.debug_frame    0x0000000000000000     0x16f8
+ .debug_frame   0x0000000000000000       0xc0 ./../ap_autotest_mptest.o
+ .debug_frame   0x00000000000000c0      0x154 ./../ap_autotest_mptest_task.o
+ .debug_frame   0x0000000000000214      0x1cc ./../ap_autotest_mptest_sub.o
+ .debug_frame   0x00000000000003e0       0xa0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(string.o)
+ .debug_frame   0x0000000000000480      0x104 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_read_args.o)
+ .debug_frame   0x0000000000000584       0x44 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_print.o)
+ .debug_frame   0x00000000000005c8      0x51c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib/andes/libatt.a(ap_autotest_common.o)
+ .debug_frame   0x0000000000000ae4      0x498 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .debug_frame   0x0000000000000f7c      0x34c /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .debug_frame   0x00000000000012c8       0x90 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .debug_frame   0x0000000000001358      0x178 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .debug_frame   0x00000000000014d0       0xd8 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .debug_frame   0x00000000000015a8      0x150 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)
+
+.debug_ranges   0x0000000000000000      0x4f0
+ .debug_ranges  0x0000000000000000      0x1d0 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(ats283f_mp.o)
+ .debug_ranges  0x00000000000001d0      0x178 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(baseband.o)
+ .debug_ranges  0x0000000000000348       0x30 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF.o)
+ .debug_ranges  0x0000000000000378       0x98 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(modem.o)
+ .debug_ranges  0x0000000000000410       0x58 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(RF_basic.o)
+ .debug_ranges  0x0000000000000468       0x88 /home/sky/Work/2853p2_bqb/sdk/ext/actions/att/att_patterns/group1/mp_test/andes/../../../..//att_patterns/lib_mp/libmp.a(rf_gl5120c.o)

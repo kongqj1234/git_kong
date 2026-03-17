@@ -1,0 +1,1 @@
+cmd_drivers/flash/built-in.o :=  /opt/csky-elfabiv2/bin/csky-abiv2-elf-ld -nostartfiles -nodefaultlibs -nostdlib -static   -r -o drivers/flash/built-in.o drivers/flash/xspi_nor_acts.o drivers/flash/xspi_nor_acts_andesc.o drivers/flash/flash_write_protection.o 
