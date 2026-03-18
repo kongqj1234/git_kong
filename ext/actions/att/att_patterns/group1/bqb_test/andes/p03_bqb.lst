@@ -23,15 +23,15 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   CONTENTS, READONLY, DEBUGGING
   5 .debug_aranges 00000280  00000000  00000000  000093e8  2**3
                   CONTENTS, READONLY, DEBUGGING
-  6 .debug_line   00000ff6  00000000  00000000  00009668  2**0
+  6 .debug_line   0000109e  00000000  00000000  00009668  2**0
                   CONTENTS, READONLY, DEBUGGING
-  7 .debug_str    00001d46  00000000  00000000  0000a65e  2**0
+  7 .debug_str    00001d5e  00000000  00000000  0000a706  2**0
                   CONTENTS, READONLY, DEBUGGING
-  8 .csky_stack_size 000001e4  00000000  00000000  0000c3b0  2**4
+  8 .csky_stack_size 000001e4  00000000  00000000  0000c470  2**4
                   CONTENTS, READONLY
-  9 .csky.attributes 0000000f  00000000  00000000  0000c594  2**0
+  9 .csky.attributes 0000000f  00000000  00000000  0000c654  2**0
                   CONTENTS, READONLY
- 10 .debug_frame  00000668  00000000  00000000  0000c5a4  2**2
+ 10 .debug_frame  00000668  00000000  00000000  0000c664  2**2
                   CONTENTS, READONLY, DEBUGGING
 SYMBOL TABLE:
 00061000 l    d  .text	00000000 .text

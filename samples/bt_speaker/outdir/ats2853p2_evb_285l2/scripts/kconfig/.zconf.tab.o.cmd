@@ -1,4 +1,4 @@
-cmd_scripts/kconfig/zconf.tab.o := gcc -Wp,-MD,scripts/kconfig/.zconf.tab.o.d -Iscripts/kconfig -Wall -Werror -Wmissing-prototypes -Wstrict-prototypes -O2 -fomit-frame-pointer -std=gnu89 -D_GNU_SOURCE -DCURSES_LOC="<ncurses.h>" -DLOCALE -Wno-format-security -DKBUILD_NO_NLS  -I/home/sky/Work/2853p2_bqb/sdk/scripts/kconfig -Iscripts/kconfig -c -o scripts/kconfig/zconf.tab.o scripts/kconfig/zconf.tab.c
+cmd_scripts/kconfig/zconf.tab.o := gcc -Wp,-MD,scripts/kconfig/.zconf.tab.o.d -Iscripts/kconfig -Wall -Werror -Wmissing-prototypes -Wstrict-prototypes -O2 -fomit-frame-pointer -std=gnu89 -D_GNU_SOURCE -DCURSES_LOC="<ncurses.h>" -DLOCALE -Wno-format-security -DKBUILD_NO_NLS  -I/home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig -Iscripts/kconfig -c -o scripts/kconfig/zconf.tab.o scripts/kconfig/zconf.tab.c
 
 source_scripts/kconfig/zconf.tab.o := scripts/kconfig/zconf.tab.c
 
@@ -48,16 +48,16 @@ deps_scripts/kconfig/zconf.tab.o := \
   /usr/include/x86_64-linux-gnu/bits/string2.h \
   /usr/include/x86_64-linux-gnu/bits/string3.h \
   /usr/lib/gcc/x86_64-linux-gnu/5/include/stdbool.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/lkc.h \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/lkc.h \
     $(wildcard include/config/.h) \
     $(wildcard include/config/prefix.h) \
     $(wildcard include/config/list.h) \
     $(wildcard include/config/y.h) \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/expr.h \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/expr.h \
     $(wildcard include/config/config.h) \
   /usr/include/assert.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/list.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/lkc_proto.h \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/list.h \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/lkc_proto.h \
   scripts/kconfig/zconf.hash.c \
   scripts/kconfig/zconf.lex.c \
   /usr/include/errno.h \
@@ -81,9 +81,9 @@ deps_scripts/kconfig/zconf.tab.o := \
   /usr/include/x86_64-linux-gnu/bits/confname.h \
   /usr/include/getopt.h \
   /usr/include/x86_64-linux-gnu/bits/unistd.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/util.c \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/lkc.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/confdata.c \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/util.c \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/lkc.h \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/confdata.c \
     $(wildcard include/config/autoconfig.h) \
     $(wildcard include/config/overwriteconfig.h) \
     $(wildcard include/config/autoheader.h) \
@@ -97,12 +97,12 @@ deps_scripts/kconfig/zconf.tab.o := \
   /usr/include/x86_64-linux-gnu/bits/uio.h \
   /usr/include/x86_64-linux-gnu/bits/fcntl2.h \
   /usr/include/x86_64-linux-gnu/bits/timex.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/expr.c \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/symbol.c \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/expr.c \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/symbol.c \
   /usr/include/regex.h \
   /usr/include/x86_64-linux-gnu/sys/utsname.h \
   /usr/include/x86_64-linux-gnu/bits/utsname.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/menu.c \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/menu.c \
 
 scripts/kconfig/zconf.tab.o: $(deps_scripts/kconfig/zconf.tab.o)
 

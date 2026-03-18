@@ -1,6 +1,6 @@
-cmd_scripts/kconfig/conf.o := gcc -Wp,-MD,scripts/kconfig/.conf.o.d -Iscripts/kconfig -Wall -Werror -Wmissing-prototypes -Wstrict-prototypes -O2 -fomit-frame-pointer -std=gnu89 -D_GNU_SOURCE -DCURSES_LOC="<ncurses.h>" -DLOCALE -Wno-format-security -DKBUILD_NO_NLS -c -o scripts/kconfig/conf.o /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/conf.c
+cmd_scripts/kconfig/conf.o := gcc -Wp,-MD,scripts/kconfig/.conf.o.d -Iscripts/kconfig -Wall -Werror -Wmissing-prototypes -Wstrict-prototypes -O2 -fomit-frame-pointer -std=gnu89 -D_GNU_SOURCE -DCURSES_LOC="<ncurses.h>" -DLOCALE -Wno-format-security -DKBUILD_NO_NLS -c -o scripts/kconfig/conf.o /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/conf.c
 
-source_scripts/kconfig/conf.o := /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/conf.c
+source_scripts/kconfig/conf.o := /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/conf.c
 
 deps_scripts/kconfig/conf.o := \
     $(wildcard include/config/.h) \
@@ -69,16 +69,16 @@ deps_scripts/kconfig/conf.o := \
   /usr/include/x86_64-linux-gnu/asm/errno.h \
   /usr/include/asm-generic/errno.h \
   /usr/include/asm-generic/errno-base.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/lkc.h \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/lkc.h \
     $(wildcard include/config/prefix.h) \
     $(wildcard include/config/list.h) \
     $(wildcard include/config/y.h) \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/expr.h \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/expr.h \
     $(wildcard include/config/config.h) \
   /usr/include/assert.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/list.h \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/list.h \
   /usr/lib/gcc/x86_64-linux-gnu/5/include/stdbool.h \
-  /home/sky/Work/2853p2_bqb/sdk/scripts/kconfig/lkc_proto.h \
+  /home/sky/Work/2853p2_test/2853p2_bqb/sdk/scripts/kconfig/lkc_proto.h \
 
 scripts/kconfig/conf.o: $(deps_scripts/kconfig/conf.o)
 
